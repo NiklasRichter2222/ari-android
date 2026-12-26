@@ -15,6 +15,7 @@ on:
     paths:
       - 'app/src/main/res/values/strings.xml'
       - 'app/src/main/res/values-*/strings.xml'
+      - 'app/src/main/java/dev/heyari/ari/locale/SupportedLocales.kt'
       - 'tools/check_translation_parity.py'
       - '.github/workflows/translation-parity.yml'
   push:
@@ -22,6 +23,7 @@ on:
     paths:
       - 'app/src/main/res/values/strings.xml'
       - 'app/src/main/res/values-*/strings.xml'
+      - 'app/src/main/java/dev/heyari/ari/locale/SupportedLocales.kt'
 
 permissions:
   contents: read

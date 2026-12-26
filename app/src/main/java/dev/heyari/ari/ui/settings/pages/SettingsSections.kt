@@ -51,6 +51,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import dev.heyari.ari.R
 import dev.heyari.ari.audio.ClipStats
+import dev.heyari.ari.locale.SupportedLocales
 import dev.heyari.ari.ui.theme.LocalAriSemanticColors
 import dev.heyari.ari.stt.ModelDownloadState
 import dev.heyari.ari.stt.RecognitionServiceOption
@@ -778,25 +779,14 @@ private fun ModelRow(
 }
 
 /**
- * Per-locale display data for the post-onboarding language picker.
- * Keep in lockstep with onboarding's `LANGUAGE_OPTIONS` and
- * `SupportedLocales.codes`. `displayName` is the language's self-name
- * — never translated, since a user picking a language they don't yet
- * speak needs to recognise it in its own form.
- */
-private data class LanguageOption(val code: String, val displayName: String)
-
-private val LANGUAGE_OPTIONS: List<LanguageOption> = listOf(
-    LanguageOption("en", "English"),
-    LanguageOption("it", "Italiano"),
-)
-
-/**
  * Lets the user change Ari's language after onboarding. Switching here
  * fans out the same way the onboarding picker does:
  * SettingsRepository.activeLocale → engine (via FfiLocaleProvider) →
  * Android per-app locale (mirrored on next process start) → all
  * composables observing `state.activeLocale`.
+ *
+ * Entries come from [SupportedLocales.entries] — adding a new locale
+ * there updates onboarding, settings, and skill dialogs together.
  *
  * Switching language does NOT auto-swap the STT model. A user who
  * picks Italian here keeps whatever STT model they had — the picker
@@ -816,7 +806,7 @@ internal fun LanguageSection(
         )
         Spacer(Modifier.height(4.dp))
 
-        LANGUAGE_OPTIONS.forEach { option ->
+        SupportedLocales.entries.forEach { option ->
             val active = option.code == activeLocale
             Card(
                 modifier = Modifier
@@ -842,7 +832,7 @@ internal fun LanguageSection(
                         modifier = Modifier.minimumInteractiveComponentSize(),
                     )
                     Text(
-                        text = option.displayName,
+                        text = option.nativeName,
                         style = MaterialTheme.typography.titleMedium,
                         fontWeight = FontWeight.Bold,
                         modifier = Modifier.weight(1f),

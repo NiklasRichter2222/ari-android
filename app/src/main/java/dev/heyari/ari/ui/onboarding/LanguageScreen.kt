@@ -26,26 +26,6 @@ import dev.heyari.ari.R
 import dev.heyari.ari.locale.SupportedLocales
 
 /**
- * One row in the language picker — locale code, display name, and
- * whether it's the current selection.
- *
- * `displayName` is the language's self-name (`"English"`, `"Italiano"`)
- * — never translated, since users picking a language they don't yet
- * speak need to recognise it in its own form rather than in their
- * current locale's translation.
- */
-private data class LanguageOption(
-    val code: String,
-    val displayName: String,
-)
-
-/** Per-locale display data. Keep in lockstep with [SupportedLocales.codes]. */
-private val LANGUAGE_OPTIONS: List<LanguageOption> = listOf(
-    LanguageOption(code = "en", displayName = "English"),
-    LanguageOption(code = "it", displayName = "Italiano"),
-)
-
-/**
  * First onboarding screen: pick the language Ari should use.
  *
  * Defaults to the system language when supported (per
@@ -55,8 +35,8 @@ private val LANGUAGE_OPTIONS: List<LanguageOption> = listOf(
  * in the chosen language without needing to re-traverse the wizard.
  *
  * The picker shows only locales Ari has end-to-end support for.
- * Adding a language is a one-line entry in [LANGUAGE_OPTIONS] +
- * the corresponding work in `SupportedLocales` and the engine.
+ * Adding a language is a one-line entry in [SupportedLocales.entries] +
+ * `values-{locale}/strings.xml` and the corresponding engine/skills work.
  */
 @Composable
 fun LanguageScreen(
@@ -85,7 +65,7 @@ fun LanguageScreen(
         Spacer(Modifier.height(24.dp))
 
         Column(modifier = Modifier.fillMaxWidth()) {
-            for (option in LANGUAGE_OPTIONS) {
+            for (option in SupportedLocales.entries) {
                 val isSelected = option.code == selected
                 Card(
                     colors = CardDefaults.cardColors(
@@ -121,7 +101,7 @@ fun LanguageScreen(
                             modifier = Modifier.minimumInteractiveComponentSize(),
                         )
                         Text(
-                            text = option.displayName,
+                            text = option.nativeName,
                             style = MaterialTheme.typography.titleMedium,
                         )
                     }

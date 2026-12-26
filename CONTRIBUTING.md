@@ -16,6 +16,17 @@ with its own contributing notes.
 Ari ships with English (canonical) and Italian. Adding a new language
 or improving an existing translation is welcome — instructions below.
 
+For adding a **new platform language end-to-end** (including engine
+normalisation, built-in skills, LLM prompts, `ari-skills` manifests, and
+Android UI), follow the single cross-repository guide:
+[`ari-engine/docs/adding-a-language.md`](https://github.com/ari-digital-assistant/ari-engine/blob/main/docs/adding-a-language.md).
+
+On Android, register every new locale once in
+`app/src/main/java/dev/heyari/ari/locale/SupportedLocales.kt`
+(`SupportedLocales.entries`) alongside `values-{locale}/strings.xml`.
+Onboarding, settings, and skill locale dialogs all read from that list,
+and `tools/check_translation_parity.py` enforces that both stay in sync.
+
 ### File layout
 
 ```

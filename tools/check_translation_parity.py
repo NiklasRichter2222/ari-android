@@ -15,9 +15,25 @@ Exit codes:
 
 from __future__ import annotations
 
+import re
 import sys
 import xml.etree.ElementTree as ET
 from pathlib import Path
+
+LOCALE_INFO_RE = re.compile(r'LocaleInfo\(\s*(?:code\s*=\s*)?"([a-z]{2,3})"')
+
+
+def extract_registered_locales(supported_locales_kt: Path) -> set[str]:
+    """Return the set of ISO codes registered in `SupportedLocales.entries`."""
+    text = supported_locales_kt.read_text(encoding="utf-8")
+    codes = set(LOCALE_INFO_RE.findall(text))
+    if not codes:
+        print(
+            f"FAIL: no LocaleInfo entries found in {supported_locales_kt}",
+            file=sys.stderr,
+        )
+        sys.exit(2)
+    return codes
 
 
 def extract_keys(strings_xml: Path) -> set[str]:
@@ -44,17 +60,16 @@ def main() -> int:
     print(f"canonical {canonical.relative_to(repo_root)}: {len(canonical_keys)} keys")
 
     locale_dirs = sorted(d for d in res_dir.iterdir() if d.name.startswith("values-"))
-    if not locale_dirs:
-        print("no locale directories — nothing to check")
-        return 0
-
     failures = 0
+    resource_locales: set[str] = set()
+
     for locale_dir in locale_dirs:
         locale_strings = locale_dir / "strings.xml"
         if not locale_strings.is_file():
             # Locale-specific resource dirs that don't have a strings.xml
             # (e.g. values-night/ for the dark theme) are fine — skip.
             continue
+        resource_locales.add(locale_dir.name.removeprefix("values-"))
         locale_keys = extract_keys(locale_strings)
         missing = canonical_keys - locale_keys
         stray = locale_keys - canonical_keys
@@ -79,9 +94,41 @@ def main() -> int:
             for k in sorted(stray):
                 print(f"    + {k}", file=sys.stderr)
 
+    supported_locales_kt = (
+        repo_root / "app" / "src" / "main" / "java" / "dev" / "heyari" / "ari" / "locale" / "SupportedLocales.kt"
+    )
+    if not supported_locales_kt.is_file():
+        print(f"FAIL: SupportedLocales.kt not found: {supported_locales_kt}", file=sys.stderr)
+        return 2
+
+    registered_locales = extract_registered_locales(supported_locales_kt) - {"en"}
+    missing_res = registered_locales - resource_locales
+    unregistered_res = resource_locales - registered_locales
+    rel_kt = supported_locales_kt.relative_to(repo_root)
+    if not missing_res and not unregistered_res:
+        print(
+            f"OK   {rel_kt}: {len(registered_locales) + 1} locale(s) "
+            f"({', '.join(sorted(registered_locales | {'en'}))}) match values-*/strings.xml"
+        )
+    else:
+        failures += 1
+        print(f"FAIL {rel_kt}: out of sync with values-*/strings.xml", file=sys.stderr)
+        for code in sorted(missing_res):
+            print(
+                f"  - '{code}' is registered in SupportedLocales.entries "
+                f"but app/src/main/res/values-{code}/strings.xml is missing",
+                file=sys.stderr,
+            )
+        for code in sorted(unregistered_res):
+            print(
+                f"  + app/src/main/res/values-{code}/strings.xml exists "
+                f"but '{code}' is not registered in SupportedLocales.entries",
+                file=sys.stderr,
+            )
+
     if failures:
         print(
-            f"\n{failures} locale(s) failed parity check. "
+            f"\n{failures} locale check(s) failed. "
             "See CONTRIBUTING.md for the no-half-translated-locales rule.",
             file=sys.stderr,
         )

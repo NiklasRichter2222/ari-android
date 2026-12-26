@@ -3,25 +3,56 @@ package dev.heyari.ari.locale
 import java.util.Locale
 
 /**
+ * Display and identity metadata for one supported Ari locale.
+ *
+ * Keep this table as the single source of truth on Android — onboarding,
+ * settings, skill locale-mismatch dialogs, and the translation parity lint
+ * all read from [SupportedLocales.entries].
+ */
+data class LocaleInfo(
+    /** ISO 639-1 lowercase language code (e.g. `"en"`, `"it"`). */
+    val code: String,
+    /** Self-name in the language itself (e.g. `"English"`, `"Italiano"`) — never translated. */
+    val nativeName: String,
+    /** English name (e.g. `"English"`, `"Italian"`) — used in English-fallback dialogs. */
+    val englishName: String,
+)
+
+/**
  * The set of languages Ari currently has end-to-end support for —
  * STT, skill regexes, prompts, presentation strings. Extending this
  * list does not on its own enable a language; the corresponding
- * resources (Whisper-turbo download, prompt files, skill `lang:`
- * entries, `strings/{locale}.json`) must also be in place.
+ * resources (`values-{locale}/strings.xml`, engine `SupportedLocale`,
+ * prompt files, built-in skill phrases, and `ari-skills` manifests)
+ * must also be in place. See `ari-engine/docs/adding-a-language.md`.
  *
  * Codes are ISO 639-1 lowercase. Region variants ("en-GB") collapse
  * to their language code on the host side (see [defaultFromSystem]).
  */
 object SupportedLocales {
     /**
-     * Currently supported language codes. Order is the canonical
-     * picker order — English first as the universal fallback,
-     * Italian as the first non-English implementation.
+     * Canonical locale metadata table. Order is the picker order —
+     * English first as the universal fallback, Italian as the first
+     * non-English implementation.
      */
-    val codes: List<String> = listOf("en", "it")
+    val entries: List<LocaleInfo> = listOf(
+        LocaleInfo(code = "en", nativeName = "English", englishName = "English"),
+        LocaleInfo(code = "it", nativeName = "Italiano", englishName = "Italian"),
+    )
+
+    /** Currently supported language codes, derived from [entries]. */
+    val codes: List<String> = entries.map { it.code }
 
     /** True if [code] is one of Ari's supported language codes. */
     fun isSupported(code: String): Boolean = code in codes
+
+    /**
+     * English display name for [code] (e.g. `"it"` -> `"Italian"`),
+     * falling back to uppercased [code] for unknown locales.
+     */
+    fun displayNameFor(code: String): String =
+        entries.firstOrNull { it.code.equals(code, ignoreCase = true) }?.englishName
+            ?: code.uppercase()
 
     /**
      * The system language code if Ari supports it, otherwise English.

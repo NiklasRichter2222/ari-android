@@ -83,6 +83,7 @@ import dev.heyari.ari.R
 import dev.heyari.ari.actions.canSetExactAlarms
 import dev.heyari.ari.actions.openExactAlarmSettings
 import dev.heyari.ari.assistant.openDefaultAssistantSettings
+import dev.heyari.ari.locale.SupportedLocales
 import dev.heyari.ari.media.hasNotificationAccess
 import dev.heyari.ari.reporting.ReportKind
 import dev.heyari.ari.ui.conversation.ReportDialog
@@ -1400,8 +1401,4 @@ private fun FactRow(label: String, value: String, onClick: (() -> Unit)? = null)
  * translated name keeps the dialog readable when the user is
  * thinking in Italian and the chrome is still English.
  */
-private fun displayLanguageName(code: String): String = when (code.lowercase()) {
-    "en" -> "English"
-    "it" -> "Italian"
-    else -> code.uppercase()
-}
+private fun displayLanguageName(code: String): String = SupportedLocales.displayNameFor(code)
