@@ -1,0 +1,1017 @@
+<resources>
+    <string name="app_name">Ari</string>
+
+    <!-- Top bar / drawer -->
+    <string name="top_bar_app_icon_description">Ari</string>
+    <string name="top_bar_open_menu">Menü öffnen</string>
+    <string name="top_bar_back">Zurück</string>
+    <string name="drawer_settings">Einstellungen</string>
+    <string name="drawer_skills">Skills</string>
+    <string name="drawer_about">Über Ari</string>
+
+    <!-- Settings categories -->
+    <string name="settings_title">Einstellungen</string>
+    <string name="settings_category_general">Allgemein</string>
+    <string name="settings_category_permissions">Berechtigungen</string>
+    <string name="settings_category_wakeword">Aktivierungswort</string>
+    <string name="settings_category_stt">Spracherkennung</string>
+    <string name="settings_category_llm">Lokales LLM</string>
+    <string name="settings_category_assistant">Assistent</string>
+    <string name="settings_category_tts">Stimme</string>
+    <string name="settings_category_conversation">Unterhaltung</string>
+    <string name="settings_category_auto_update">Automatische Updates</string>
+    <string name="settings_category_devices">Geräte</string>
+
+    <!-- Conversation settings -->
+    <string name="settings_conversation_barge_in_title">Ari beim Sprechen unterbrechen</string>
+    <string name="settings_conversation_barge_in_desc">Sprich während einer Unterhaltung einfach los, um Ari zu unterbrechen. Erfordert ein Gerät mit Hardware-Echounterdrückung.</string>
+    <string name="settings_conversation_memory_title">Unterhaltungen merken</string>
+    <string name="settings_conversation_memory_desc">Ari merkt sich die letzten Nachrichten, um Rückfragen im Zusammenhang zu beantworten.</string>
+    <string name="settings_conversation_memory_disabled_note">Der Gesprächsmodus ist nicht verfügbar, solange das deaktiviert ist.</string>
+    <string name="settings_conversation_length_title">Wie lange Ari sich erinnert</string>
+    <string name="settings_conversation_length_desc">Mit einem längeren Verlauf kannst du später dort weitermachen, wo du aufgehört hast. Der lokale Assistent behält so viel, wie in den Speicher passt.</string>
+    <string name="settings_conversation_length_short">Kurz</string>
+    <string name="settings_conversation_length_short_blurb">Fünf Wechsel, nach 90 Sekunden Ruhe vergessen.</string>
+    <string name="settings_conversation_length_medium">Mittel</string>
+    <string name="settings_conversation_length_medium_blurb">Zehn Wechsel, nach 5 Minuten Ruhe vergessen.</string>
+    <string name="settings_conversation_length_long">Lang</string>
+    <string name="settings_conversation_length_long_blurb">Zwanzig Wechsel, nach 15 Minuten Ruhe vergessen.</string>
+    <string name="settings_personality_title">Persönlichkeit</string>
+    <string name="settings_personality_desc">Beschreibe, wie Ari sprechen soll. Das prägt Antworten deines KI-Assistenten; Skills wie Timer oder Wetter behalten ihren eigenen Ton.</string>
+    <string name="settings_personality_placeholder">Zum Beispiel: freundlich und locker, ab und zu mit einem Witz.</string>
+    <string name="settings_personality_count">%1$d / %2$d</string>
+    <string name="settings_remembered_facts_title">Gemerkte Fakten</string>
+    <string name="settings_remembered_facts_desc">Ari merkt sich Dinge nur, wenn du darum bittest — sag „merk dir, dass …“. Sie bleiben gespeichert, bis du sie löschst.</string>
+    <string name="settings_remembered_facts_empty">Noch nichts gemerkt.</string>
+    <string name="settings_remembered_facts_forget_all">Alles vergessen</string>
+    <string name="settings_remembered_facts_delete">Löschen</string>
+
+    <!-- Auto-update settings -->
+    <string name="auto_update_master_title">Lokale Modelle automatisch aktualisieren</string>
+    <string name="auto_update_master_summary">Prüft regelmäßig auf neue Versionen des lokalen LLM- und Spracherkennungsmodells. Updates werden nie automatisch installiert — du bekommst eine Benachrichtigung.</string>
+    <string name="auto_update_metered_title">Mobile Daten verwenden</string>
+    <string name="auto_update_metered_summary">Standardmäßig aus. Modelle können mehrere Hundert MB bis einige GB groß sein; lass das aus, um nur im WLAN zu prüfen.</string>
+    <string name="auto_update_check_now">Jetzt prüfen</string>
+    <string name="auto_update_checking">Prüfe…</string>
+    <string name="auto_update_last_checked_never">Noch nie geprüft</string>
+    <string name="auto_update_last_checked_just_now">Gerade eben geprüft</string>
+    <string name="auto_update_last_checked_minutes">Vor %1$d Min. geprüft</string>
+    <string name="auto_update_last_checked_hours">Vor %1$d Std. geprüft</string>
+    <string name="auto_update_last_checked_days">Vor %1$d T. geprüft</string>
+    <string name="auto_update_section_pending">Verfügbare Updates</string>
+    <string name="auto_update_section_installed">Installierte Modelle</string>
+    <string name="auto_update_no_updates">Alle lokalen Modelle sind aktuell.</string>
+    <string name="auto_update_pending_size">%1$s — %2$s</string>
+    <string name="auto_update_pending_versions">v%1$s → v%2$s</string>
+    <string name="auto_update_apply">Jetzt aktualisieren</string>
+    <string name="auto_update_skip">Diese Version überspringen</string>
+    <string name="auto_update_applying">Aktualisiere…</string>
+    <string name="auto_update_apply_failed">Update fehlgeschlagen: %1$s</string>
+    <string name="auto_update_apply_succeeded">%1$s auf v%2$s aktualisiert</string>
+    <string name="auto_update_reset_skipped">Übersprungene Versionen zurücksetzen</string>
+    <string name="auto_update_installed_version">Installiert: v%1$s</string>
+    <string name="auto_update_no_models_installed">Noch keine lokalen Modelle installiert. Automatische Updates werden aktiv, sobald du mindestens eines installiert hast.</string>
+
+    <!-- Skills -->
+    <string name="skills_title">Skills</string>
+    <string name="skills_tab_installed">Installiert</string>
+    <string name="skills_tab_browse">Entdecken</string>
+    <string name="skills_search_hint">Skills suchen</string>
+    <string name="skills_refresh">Aktualisieren</string>
+    <string name="skills_install">Installieren</string>
+    <string name="skills_uninstall">Deinstallieren</string>
+    <string name="skills_update_to_version">Auf v%1$s aktualisieren</string>
+    <string name="skills_update_available_pill">Update verfügbar</string>
+    <string name="skills_uninstall_confirm_title">Skill deinstallieren?</string>
+    <string name="skills_uninstall_confirm_message">%1$s wird entfernt und seine gespeicherten Daten werden gelöscht. Das kann nicht rückgängig gemacht werden.</string>
+    <string name="skills_uninstall_confirm_ok">Deinstallieren</string>
+    <string name="skills_uninstall_confirm_cancel">Abbrechen</string>
+    <string name="skills_last_checked_never">Noch nicht geprüft</string>
+    <string name="skills_last_checked_just_now">Gerade eben geprüft</string>
+    <string name="skills_last_checked_minutes">Vor %1$d Min. geprüft</string>
+    <string name="skills_last_checked_hours">Vor %1$d Std. geprüft</string>
+    <string name="skills_last_checked_days">Vor %1$d T. geprüft</string>
+    <string name="skills_empty_installed">Noch keine Community-Skills installiert.</string>
+    <string name="skills_empty_browse">Keine Skills entsprechen deiner Suche.</string>
+    <string name="skills_empty_browse_all_installed">Alle passenden Skills sind bereits installiert.</string>
+    <string name="skills_browse_hide_installed">Installierte ausblenden</string>
+    <string name="skill_suggestion_open">%1$s holen</string>
+    <string name="skills_detail_version">Version %1$s</string>
+    <string name="skills_detail_installed_badge">Installiert</string>
+    <string name="skills_detail_author">Autor</string>
+    <string name="skills_detail_homepage">Homepage</string>
+    <string name="skills_detail_license">Lizenz</string>
+    <string name="skills_detail_capabilities">Berechtigungen</string>
+    <string name="skills_detail_languages">Sprachen</string>
+    <string name="skills_detail_no_capabilities">Keine</string>
+    <string name="skills_detail_about">Über diesen Skill</string>
+    <string name="skills_detail_settings">Einstellungen</string>
+    <string name="skills_detail_skill_detail">Skill-Details</string>
+    <string name="skills_detail_screenshots">Screenshots</string>
+    <string name="skills_detail_screenshot_of">Screenshot von %1$s</string>
+    <string name="skills_install_locale_mismatch_title">Sprache nicht unterstützt</string>
+    <string name="skills_install_locale_mismatch_message">Dieser Skill ist nicht auf %1$s verfügbar. Unterstützt: %2$s. Er wird in diesen Sprachen antworten. Trotzdem fortfahren?</string>
+    <string name="skills_install_locale_mismatch_continue">Trotzdem installieren</string>
+    <string name="skills_fdroid_notice_title">Skills kommen nicht von F-Droid</string>
+    <string name="skills_fdroid_notice_message">Skills sind kleine Programme. Ari lädt sie und ihre Updates aus dem eigenen Verzeichnis herunter, sodass sie nicht von F-Droid geprüft werden. Ari installiert nur Skills, die vom Ari-Projekt signiert sind.</string>
+    <string name="skills_set_as_default_assistant_title">Als Standard-Assistent festlegen?</string>
+    <string name="skills_set_as_default_assistant_message">%1$s ist installiert. Möchtest du ihn als Standard-Assistenten festlegen? Ari leitet alles dorthin weiter, was keinem direkten Skill entspricht.</string>
+    <string name="skills_set_as_default_assistant_confirm">Als Standard setzen</string>
+    <string name="skills_set_as_default_assistant_dismiss">Jetzt nicht</string>
+    <string name="skills_fsn_nudge_title">Vollbild-Alarme erlauben?</string>
+    <string name="skills_fsn_nudge_message">%1$s kann einen Vollbild-Alarm anzeigen, der deinen Sperrbildschirm übernimmt — wie ein klingelnder Wecker. Aktiviere Vollbild-Alarme, damit er dich auch bei gesperrtem Handy erreicht.</string>
+    <string name="skills_fsn_nudge_confirm">Einstellungen öffnen</string>
+    <string name="skills_fsn_nudge_dismiss">Jetzt nicht</string>
+    <string name="exact_alarms_nudge_title">Alarme pünktlich auslösen?</string>
+    <string name="exact_alarms_nudge_message">%1$s braucht Androids Berechtigung für genaue Alarme. Ohne sie kann Android einen Alarm bei längeren Zeiten um mehrere Minuten verzögern. Aktiviere sie für Ari auf dem nächsten Bildschirm.</string>
+    <string name="exact_alarms_confirm">Einstellungen öffnen</string>
+    <string name="exact_alarms_dismiss">Jetzt nicht</string>
+    <string name="skills_assistant_nudge_title">Nachrichten per Sprache senden?</string>
+    <string name="skills_assistant_nudge_message">%1$s kann Nachrichten ohne Berühren des Bildschirms senden — aber nur, solange Ari dein Standard-Assistent ist. Andernfalls öffnet Ari deine Nachrichten-App mit dem fertigen Text und du tippst auf Senden.</string>
+    <string name="skills_assistant_nudge_confirm">Einstellungen öffnen</string>
+    <string name="skills_assistant_nudge_dismiss">Jetzt nicht</string>
+    <string name="skills_media_nudge_title">Mediensteuerung</string>
+    <string name="skills_media_nudge_message">%1$s kann die Wiedergabe steuern — Pause, Weiter und mehr —, wenn du Medienzugriff erlaubst.</string>
+    <string name="skills_media_nudge_confirm">Einstellungen öffnen</string>
+    <string name="skills_media_nudge_dismiss">Jetzt nicht</string>
+    <string name="skills_reply_nudge_title">Auf Nachrichten antworten</string>
+    <string name="skills_reply_nudge_message">%1$s kann freihändig auf Nachrichten antworten — aber nur, wenn du Zugriff auf deine Benachrichtigungen erlaubst. Darüber erreicht er die Unterhaltung.</string>
+    <string name="skills_reply_nudge_confirm">Einstellungen öffnen</string>
+    <string name="skills_reply_nudge_dismiss">Jetzt nicht</string>
+    <string name="skills_browse_in_english_fallback">Beschreibung auf Englisch (noch keine Übersetzung)</string>
+
+    <!-- Skill install/registry error messages -->
+    <string name="skills_error_network">Verzeichnis nicht erreichbar — prüf deine Verbindung.</string>
+    <string name="skills_error_bad_status">Das Skill-Verzeichnis ist vorübergehend nicht verfügbar. Versuch es später noch einmal.</string>
+    <string name="skills_error_too_large">Dieser Skill ist zu groß zum Installieren.</string>
+    <string name="skills_error_integrity">Dieser Skill konnte nicht verifiziert werden und wurde nicht installiert.</string>
+    <string name="skills_error_registry">Skill-Verzeichnis konnte nicht geladen werden. Bitte versuch es noch einmal.</string>
+    <string name="skills_error_not_found">Dieser Skill ist nicht mehr im Verzeichnis.</string>
+    <string name="skills_error_not_installed">Dieser Skill ist nicht installiert.</string>
+    <string name="skills_error_manifest">Skill-Manifest konnte nicht gelesen werden.</string>
+    <string name="skills_error_manifest_unavailable">Für diesen Skill gibt es im Verzeichnis noch keine Vorschau.</string>
+    <string name="skills_error_trust_key">Signaturschlüssel-Fehler — installiere Ari neu.</string>
+    <string name="skills_error_unsupported_engine">Dieser Skill benötigt eine neuere Version von Ari.</string>
+    <string name="skills_error_store">Fehler im lokalen Skill-Speicher: %1$s</string>
+    <string name="skills_error_generic">Etwas ist schiefgelaufen.</string>
+
+    <!-- Menu -->
+    <string name="drawer_setup_wizard">Einrichtungsassistent</string>
+
+    <!-- Settings sections -->
+    <string name="settings_section_app">App-Einstellungen</string>
+    <string name="settings_section_listening">Zuhören &amp; Sprache</string>
+    <string name="settings_section_ai">KI</string>
+    <string name="settings_section_debug">Debug</string>
+    <string name="settings_category_debug">Debug</string>
+    <string name="settings_category_listening">Zuhören</string>
+    <string name="settings_category_developer">Entwickler</string>
+    <string name="settings_recordings_heading">Aufnahmen</string>
+    <string name="settings_what_to_record">Was aufgenommen wird</string>
+    <string name="settings_keep_wake_title">Aktivierungswort-Aufnahmen behalten</string>
+    <string name="settings_keep_wake_blurb">Behält die Aufnahme, wenn Ari durch das Aktivierungswort geweckt wurde. Das sind die Beispiele, die zeigen, dass es funktioniert.</string>
+    <string name="settings_keep_everything_title">Alle Gespräche aufnehmen</string>
+    <string name="settings_keep_everything_blurb">Nimmt jede Aktivierung und jedes gesprochene Gespräch mit Ari auf, unabhängig von den drei Schaltern oben. Praktisch bei der Fehlersuche, sonst eher speicherintensiv.</string>
+    <string name="settings_storage_wake_title">Aktivierungswort-Clips auf diesem Gerät</string>
+    <string name="settings_storage_command_title">Befehlsaufnahmen auf diesem Gerät</string>
+    <string name="settings_why_share_title">Warum teilen?</string>
+    <string name="settings_why_share_blurb">Aris Aktivierungswort wurde mit nur wenigen Stimmen in wenigen Räumen trainiert. Aufnahmen von echten Handys, echten Akzenten und echten Küchen sind das Einzige, was es zuverlässiger macht.\n\nDas Teilen ist standardmäßig aus und vollkommen freiwillig. Ari funktioniert genauso gut ohne. Nur die Kategorien, die du einschaltest, werden gesendet — nur im WLAN und nur Aufnahmen, die nach deiner Zustimmung entstanden sind. Sie landen anonym unter einem Code, ohne Konto, ohne Namen und ohne Verknüpfung zu Fehlerberichten.\n\nAufnahmen können Stimmen anderer Menschen und Gespräche in der Nähe enthalten. Bitte teile nur, was auch ein Fremder hören dürfte.</string>
+    <string name="settings_what_to_share">Was geteilt wird</string>
+    <string name="settings_share_wake_title">Aktivierungswort-Aufnahmen teilen</string>
+    <string name="settings_share_false_trigger_title">Fehlaktivierungs-Audio teilen</string>
+    <string name="settings_share_command_title">Befehlsaufnahmen teilen</string>
+    <string name="settings_share_everything_title">Alle Gesprächsaufnahmen teilen</string>
+    <string name="settings_share_needs_keep">Ari speichert diese Aufnahmen nicht, daher gibt es nichts zu teilen. Schalte zuerst oben die passende Option unter „Was aufgenommen wird“ ein.</string>
+    <string name="settings_contributor_code_title">Dein Mitwirkenden-Code</string>
+    <string name="settings_contributor_code_blurb">Die einzige Kennung an allem, was du teilst. Bewahre ihn sicher auf: Damit kannst du deine Aufnahmen löschen lassen, falls du dieses Handy verlierst oder Ari neu installierst.</string>
+    <string name="settings_contributor_code_copy">Kopieren</string>
+    <string name="settings_contributor_code_copied">Mitwirkenden-Code kopiert</string>
+    <string name="settings_contributor_code_restore">Ich habe einen Code aus einer früheren Installation</string>
+    <string name="settings_contributor_code_restore_title">Mitwirkenden-Code eingeben</string>
+    <string name="settings_contributor_code_restore_body">Füge den gespeicherten Code aus einer früheren Installation ein. Ari teilt ab sofort unter diesem Code, und „Meine geteilten Daten löschen“ entfernt auch frühere Aufnahmen.</string>
+    <string name="settings_contributor_code_restore_invalid">Das sieht nicht nach einem gültigen Mitwirkenden-Code aus.</string>
+    <string name="settings_delete_shared_title">Meine geteilten Daten löschen</string>
+    <string name="settings_delete_shared_confirm">Alle Aufnahmen, die du geteilt hast, werden gelöscht und das Teilen wird ausgeschaltet. Aufnahmen, die bereits zum Trainieren eines Modells verwendet wurden, können nicht nachträglich entfernt werden. Auf diesem Handy wird nichts verändert.</string>
+    <string name="settings_delete_shared_action">Löschen</string>
+    <string name="settings_delete_shared_done">Deine geteilten Aufnahmen wurden gelöscht und das Teilen ist jetzt aus.</string>
+    <string name="settings_delete_shared_failed">Server nicht erreichbar. Es wurde nichts gelöscht — versuch es erneut, sobald du eine Verbindung hast.</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_recordings_title">Aufnahmen</string>
+    <string name="onboarding_recordings_blurb">Ari kann Aufnahmen von dem behalten, was es hört, und du kannst sie beisteuern, damit das Aktivierungswort bei echten Stimmen besser wird. Hier ist alles aus — Ari funktioniert auch so einwandfrei.</string>
+    <string name="onboarding_language_title">Wähle deine Sprache</string>
+    <string name="onboarding_language_body">Such dir die Sprache aus, in der Ari zuhört und spricht. Du kannst das jederzeit in den Einstellungen ändern.</string>
+    <string name="onboarding_language_continue">Weiter</string>
+    <string name="onboarding_welcome_title">Willkommen bei Ari!</string>
+    <string name="onboarding_welcome_title_revisit">Willkommen zurück!</string>
+    <string name="onboarding_welcome_body">Ari ist ein Open-Source-Sprachassistent, bei dem deine Privatsphäre an erster Stelle steht. Dieser Assistent hilft dir beim Einrichten. Du kannst alles später in den Einstellungen ändern oder ihn über das Menü erneut starten.</string>
+    <string name="onboarding_get_started">Los geht\'s</string>
+    <string name="onboarding_skip">Überspringen</string>
+    <string name="onboarding_next">Weiter</string>
+    <string name="onboarding_import_settings">Einstellungen aus Datei importieren</string>
+    <string name="onboarding_back">Zurück</string>
+    <string name="onboarding_done">Fertig</string>
+
+    <string name="onboarding_permissions_title">Berechtigungen</string>
+    <string name="onboarding_permissions_body">Damit funktioniert Ari am besten. Tippe, um sie zu erteilen oder zu verwalten.</string>
+    <string name="onboarding_permissions_missing_title">Ohne Berechtigungen fortfahren?</string>
+    <string name="onboarding_permissions_missing_mic">Du kannst weder das Aktivierungswort noch Spracheingabe nutzen. Tippen geht weiterhin.</string>
+    <string name="onboarding_permissions_missing_notifications">Ari kann nicht anzeigen, was es tut, während es im Hintergrund zuhört.</string>
+    <string name="onboarding_permissions_missing_overlay">Das Aktivierungswort funktioniert bei gesperrtem Handy nur einmal pro Sitzung.</string>
+    <string name="onboarding_permissions_missing_battery">Android kann Ari im Hintergrund beenden, sodass das Aktivierungswort ohne Warnung verstummt.</string>
+    <string name="onboarding_permissions_stay">Bleiben und erteilen</string>
+    <string name="onboarding_permissions_continue">Trotzdem weiter</string>
+
+    <string name="onboarding_wakeword_title">Aktivierungswort</string>
+    <string name="onboarding_wakeword_body">Sag das, um Ari zu wecken. Wähle eine Phrase und wie empfindlich Ari darauf reagiert.</string>
+    <string name="onboarding_wakeword_start_listening">Jetzt zuhören starten</string>
+    <string name="onboarding_wakeword_start_listening_help">Damit hört Ari sofort zu. Du kannst in den allgemeinen Einstellungen auch festlegen, dass Ari beim Systemstart loslegt — das sind getrennte Schalter.</string>
+
+    <string name="onboarding_listening_title">Zuhören</string>
+    <string name="onboarding_listening_body">Dauerhaftes Zuhören reagiert am schnellsten, verbraucht aber auch am meisten Akku. Wähle, wann Ari zuhören soll — das kannst du jederzeit feinjustieren.</string>
+    <string name="onboarding_listening_custom_note">Zeitpläne und Orte haben eigene Einstellungsseiten — du findest sie nach der Einrichtung unter Einstellungen → Zuhören.</string>
+
+    <string name="onboarding_stt_title">Spracherkennung</string>
+    <string name="onboarding_stt_blurb_lead">Ari transkribiert deine Stimme standardmäßig direkt auf deinem Handy.</string>
+    <string name="onboarding_stt_blurb_emphasis">Audio verlässt dein Handy nie, außer du willst es.</string>
+    <string name="onboarding_stt_body">Ari transkribiert deine Stimme lokal auf dem Gerät. <b>Audio verlässt dein Handy nie.</b></string>
+    <string name="onboarding_stt_model_on_continue">Wird beim Fortfahren heruntergeladen (%1$s).</string>
+    <string name="onboarding_stt_model_downloading">Wird heruntergeladen. Du kannst schon weitermachen.</string>
+    <string name="onboarding_stt_model_downloaded">Bereits heruntergeladen.</string>
+
+    <string name="onboarding_assistant_title">Assistent</string>
+    <string name="onboarding_assistant_body">Für die meisten Dinge nutzt Ari Skills. Für alles andere kannst du einen Assistenten wählen — oder keinen.</string>
+    <string name="onboarding_assistant_none">Keiner</string>
+    <string name="onboarding_assistant_none_blurb">Kein KI-Assistent. Ari reagiert nur auf direkte Befehle und versucht nicht, natürliche Sprache zu deuten.</string>
+    <string name="onboarding_assistant_none_pro_1">Schnellste Antwortzeit</string>
+    <string name="onboarding_assistant_none_pro_2">Funktioniert komplett offline</string>
+    <string name="onboarding_assistant_none_pro_3">Nichts einzurichten</string>
+    <string name="onboarding_assistant_none_con_1">Ari sagt dir, wenn es nicht helfen kann</string>
+    <string name="onboarding_assistant_ondevice">Auf dem Gerät</string>
+    <string name="onboarding_assistant_ondevice_blurb">Ari nutzt lokale KI-Modelle, um deine Befehle zu verstehen. Kein Internet nötig, aber je nach Modell weniger fähig als Cloud-Assistenten.</string>
+    <string name="onboarding_assistant_ondevice_pro_1">100 % privat — nichts verlässt dein Handy</string>
+    <string name="onboarding_assistant_ondevice_pro_2">Kein Konto, kein API-Schlüssel, kein Internet nötig</string>
+    <string name="onboarding_assistant_ondevice_con_1">Kleiner und weniger fähig als Cloud-Assistenten</string>
+    <string name="onboarding_assistant_ondevice_con_2">Braucht mehr Akku und Speicherplatz</string>
+    <string name="onboarding_assistant_cloud">Cloud</string>
+    <string name="onboarding_assistant_cloud_blurb">Nutzt einen Cloud-Anbieter zur Beantwortung von Fragen.</string>
+    <string name="onboarding_assistant_cloud_pro_1">Leistungsstark und vielseitig</string>
+    <string name="onboarding_assistant_cloud_pro_2">Bewältigt ein breites Spektrum an Fragen</string>
+    <string name="onboarding_assistant_cloud_con_1">Braucht Internet</string>
+    <string name="onboarding_assistant_cloud_con_2">Textnachrichten werden an einen Cloud-Anbieter gesendet</string>
+    <string name="onboarding_assistant_cloud_con_3">Erfordert ggf. einen API-Schlüssel oder ein Konto</string>
+    <string name="onboarding_assistant_cloud_privacy">Deine Stimme wird auf dem Gerät transkribiert. Nur der Text geht an den Cloud-Anbieter. Ari streamt niemals Audio an Dritte.</string>
+    <string name="onboarding_assistant_cloud_later">Cloud-Assistenten werden als Skills installiert. Ari unterstützt unter anderem ChatGPT, Claude und Gemini. Du kannst deinen Favoriten danach im Skills-Bereich auswählen und installieren.</string>
+    <string name="onboarding_assistant_model_size_blurb">Wähle eine Modellgröße. Du kannst sie später in den Einstellungen ändern.</string>
+
+    <string name="onboarding_general_title">Feinschliff</string>
+    <string name="onboarding_general_body">Ein paar letzte Optionen, damit Ari genau so läuft, wie du es willst.</string>
+
+    <string name="onboarding_complete_title">Alles bereit</string>
+    <string name="onboarding_complete_title_revisit">Aktualisiert</string>
+    <string name="onboarding_complete_try">Probier mal:</string>
+    <string name="onboarding_complete_example">Hey Ari, wie spät ist es?</string>
+    <string name="onboarding_complete_or_type">Oder schreib einfach etwas in den Chat.</string>
+    <string name="onboarding_complete_cloud_nudge">Du hast einen Cloud-Assistenten gewählt. Such dir jetzt einen aus und installiere ihn, um loszulegen.</string>
+    <string name="onboarding_complete_browse_cloud">Cloud-Assistenten entdecken</string>
+    <string name="onboarding_complete_mic_denied">Sprache ist aus. Du kannst Ari weiter schreiben. Erlaube den Mikrofonzugriff in den Einstellungen, um Sprache zu aktivieren.</string>
+
+    <!-- About -->
+    <string name="about_title">Über Ari</string>
+    <string name="about_tagline">Open-Source-Sprachassistent</string>
+    <string name="about_version">Version %1$s</string>
+    <string name="about_github">Auf GitHub ansehen</string>
+    <string name="about_github_url">https://github.com/ari-digital-assistant/ari-android</string>
+    <string name="about_privacy">Datenschutzerklärung</string>
+    <string name="about_privacy_url">https://heyari.dev/privacy</string>
+
+    <!-- In-app update banner -->
+    <string name="update_banner_model_one">1 Modell-Update verfügbar</string>
+    <string name="update_banner_model_many">%1$d Modell-Updates verfügbar</string>
+    <string name="update_banner_skill_one">1 Skill-Update verfügbar</string>
+    <string name="update_banner_skill_many">%1$d Skill-Updates verfügbar</string>
+    <string name="update_banner_update_all">Alle aktualisieren</string>
+    <string name="update_banner_details">Details</string>
+    <string name="update_banner_dismiss">Schließen</string>
+    <string name="update_banner_progress_model">Aktualisiere %1$s — %2$d von %3$d</string>
+    <string name="update_banner_progress_skill">Installiere %1$s — %2$d von %3$d</string>
+    <string name="update_banner_terminal_all_success">%1$d Update(s) installiert</string>
+    <string name="update_banner_terminal_all_failed">Alle %1$d Updates fehlgeschlagen</string>
+    <string name="update_banner_terminal_partial">%1$d von %2$d Updates installiert — tippe auf Details für den Rest</string>
+
+    <!-- Common buttons / labels -->
+    <string name="action_cancel">Abbrechen</string>
+    <string name="action_save">Speichern</string>
+    <string name="action_delete">Löschen</string>
+    <string name="action_open_settings">Einstellungen öffnen</string>
+    <string name="action_later">Später</string>
+    <string name="action_continue">Weiter</string>
+    <string name="action_ok">OK</string>
+    <string name="action_yes">Ja</string>
+    <string name="action_no">Nein</string>
+    <string name="download_button_with_size">%1$s herunterladen</string>
+
+    <!-- Conversation screen -->
+    <string name="conversation_input_placeholder">Ari hört nicht zu. Schreib deine Frage</string>
+    <string name="conversation_input_placeholder_listening">Ari hört zu. Sag „%1$s“ oder schreib etwas</string>
+    <string name="conversation_listening_placeholder">Ich höre zu…</string>
+    <string name="conversation_send">Senden</string>
+    <string name="conversation_talk">Mit Ari sprechen</string>
+    <string name="conversation_stop_dictation">Diktat stoppen</string>
+    <string name="conversation_timestamp_now">jetzt</string>
+    <string name="conversation_forgotten_note">Ari hat die Unterhaltung darüber vergessen</string>
+    <string name="conversation_open_menu">Menü öffnen</string>
+    <string name="listening_mode_switch_never_description">Nie zuhören</string>
+    <string name="listening_mode_switch_custom_description">Nach Zeitplan zuhören</string>
+    <string name="listening_mode_switch_always_description">Immer zuhören</string>
+    <string name="conversation_voice_disabled_body">Für Sprachfunktionen brauchst du die Mikrofonberechtigung und ein heruntergeladenes Sprachmodell. Du kannst unten weiter schreiben.</string>
+    <string name="conversation_setup_needed_title">Einrichtung nötig</string>
+    <string name="conversation_cloud_setup_title">Cloud-Assistenten wählen</string>
+    <string name="conversation_cloud_setup_body">Du hast bei der Einrichtung einen Cloud-Assistenten gewählt, aber noch keinen installiert. Installiere ChatGPT, Claude oder Gemini — bis dahin antwortet Ari nur bei direkten Skill-Treffern.</string>
+    <string name="conversation_cloud_setup_button">Cloud-Assistenten entdecken</string>
+    <string name="conversation_listening_setup_title">Zuhören fertig einrichten</string>
+    <string name="conversation_listening_setup_body">Du hast einen Zeitplan oder Ort gewählt, aber noch keinen angelegt. Bis dahin hört Ari unter dieser Bedingung nicht zu.</string>
+    <string name="conversation_listening_setup_button">Zuhören einrichten</string>
+    <string name="conversation_places_location_title">Deine Orte brauchen Standortzugriff</string>
+    <string name="conversation_places_location_body">Ari hört an deinen Orten zu, kann aber ohne Standortzugriff nicht erkennen, wann du dort bist. Erlaube ihn auf der Orte-Seite.</string>
+    <string name="conversation_places_location_button">Standort erlauben</string>
+    <string name="conversation_exact_alarms_title">Timer können zu spät klingeln</string>
+    <string name="conversation_exact_alarms_body">Android kann Timer, Wecker von einem gekoppelten Computer und Zuhör-Zeitpläne um mehrere Minuten verzögern. Damit sie pünktlich sind, erlaube Ari auf dem nächsten Bildschirm Alarme und Erinnerungen.</string>
+    <string name="conversation_assistant_key_title">%1$s braucht einen API-Schlüssel</string>
+    <string name="conversation_assistant_key_body">%1$s ist dein Assistent, hat aber noch keinen API-Schlüssel und kann deshalb nicht antworten. Trag den Schlüssel in den Einstellungen ein.</string>
+    <string name="conversation_speech_key_title">Spracherkennung braucht einen Schlüssel</string>
+    <string name="conversation_speech_key_body">Ari ist auf Spracherkennung mit OpenAI eingestellt, aber es fehlt noch ein API-Schlüssel.</string>
+    <string name="conversation_add_key_button">Schlüssel hinzufügen</string>
+    <string name="conversation_downloading_header">Lädt im Hintergrund</string>
+    <string name="conversation_downloading_stt_model">Spracherkennungsmodell</string>
+    <string name="conversation_downloading_llm_model">Assistenten-Modell</string>
+    <string name="llm_download_waiting">Pausiert bei %1$s von %2$s, wird automatisch fortgesetzt</string>
+
+    <!-- Voice overlay -->
+    <string name="voice_overlay_title">Ari</string>
+    <string name="voice_overlay_listening">Höre zu…</string>
+    <string name="voice_overlay_thinking">Denke nach…</string>
+    <string name="voice_overlay_dismiss">Schließen</string>
+
+    <string name="mic_disclosure_title">Ari hört auf „Hey Ari“</string>
+    <string name="mic_disclosure_background">Um auf das Aktivierungswort zu reagieren, nutzt Ari das Mikrofon im Hintergrund — auch wenn die App geschlossen und der Bildschirm aus ist. Solange Ari zuhört, erscheint eine dauerhafte Benachrichtigung. Wann Ari zuhört, legst du in den Einstellungen fest.</string>
+    <string name="mic_disclosure_on_device">Dieses Audio wird direkt auf dem Gerät auf das Aktivierungswort geprüft und sofort verworfen. Nichts wird gespeichert, solange du die Aufnahmeoptionen in den Einstellungen (standardmäßig aus) nicht aktivierst. Was du danach sagst, wird ebenfalls lokal transkribiert — außer du wählst selbst einen Cloud-Dienst.</string>
+    <string name="mic_disclosure_next">Android fragt als Nächstes nach dem Mikrofon.</string>
+    <string name="mic_disclosure_continue">Weiter</string>
+    <string name="mic_disclosure_not_now">Jetzt nicht</string>
+
+    <string name="location_disclosure_title">Ari nutzt deinen Standort für Orte</string>
+    <string name="location_disclosure_background">Ari erfasst Standortdaten, um das Zuhören an deinen Orten zu ermöglichen, auch wenn die App geschlossen ist oder nicht genutzt wird.</string>
+    <string name="location_disclosure_use">So merkt Ari, wann du an einem hinzugefügten Ort ankommst oder ihn verlässt. Deine Orte bleiben auf diesem Gerät.</string>
+    <string name="location_disclosure_next">Android fragt als Nächstes nach dem Standort.</string>
+    <string name="location_disclosure_continue">Weiter</string>
+    <string name="location_disclosure_not_now">Jetzt nicht</string>
+
+    <!-- Permissions section (used by onboarding + settings) -->
+    <string name="permission_microphone_label">Mikrofon</string>
+    <string name="permission_microphone_description">Erforderlich für Aktivierungswort und Spracheingabe</string>
+    <string name="permission_notifications_label">Benachrichtigungen</string>
+    <string name="permission_notifications_description">Erforderlich, um den Zuhör-Status anzuzeigen</string>
+    <string name="permission_location_label">Standort</string>
+    <string name="permission_location_description">Für Wetter und ortsbezogene Skills</string>
+    <string name="permission_exact_alarms_label">Alarme und Erinnerungen</string>
+    <string name="permission_exact_alarms_description">Lässt Timer, Wecker von einem gekoppelten Computer und Zuhör-Zeitpläne exakt auslösen. Ohne diese Berechtigung kann Android sie um mehrere Minuten verzögern.</string>
+    <string name="permission_lockscreen_label">Aktivierungswort im Sperrbildschirm</string>
+    <string name="permission_lockscreen_description">Erforderlich, damit das Aktivierungswort auch bei gesperrtem Handy funktioniert — ähnlich wie bei Anrufen. Android nennt das „Über anderen Apps einblenden“, Ari zeichnet aber nichts über andere Apps. Es nutzt die Berechtigung nur, um den eigenen Sprachbildschirm zu öffnen.</string>
+    <string name="permission_lockscreen_restricted_help">Falls Android den Zugriff verweigert: Öffne Aris App-Info, tippe auf ⋮, wähle „Eingeschränkte Einstellungen zulassen“ und versuch es noch einmal. Android macht das bei manuell installierten Dateien.</string>
+    <string name="permission_battery_label">Akkunutzung im Hintergrund</string>
+    <string name="permission_battery_description">Android schickt ungenutzte Apps zum Stromsparen schlafen, was Ari unbemerkt am Zuhören hindern kann. Hier öffnest du Aris Akkueinstellungen und kannst den Hintergrundverbrauch auf „Nicht eingeschränkt“ stellen.</string>
+    <string name="permission_fsn_label">Vollbild-Benachrichtigungen</string>
+    <string name="permission_fsn_description">Optional. Erlaubt es einem Timer oder kritischen Alarm, den Sperrbildschirm als Fallback zu übernehmen. Wird nur beim Installieren eines passenden Skills angefragt.</string>
+    <string name="permission_status_granted">Erteilt</string>
+    <string name="permission_status_grant">Erteilen</string>
+    <string name="permission_status_open_android_settings">Android-Einstellungen öffnen</string>
+    <string name="permission_chip_recommended">EMPFOHLEN</string>
+    <string name="permission_chip_optional">OPTIONAL</string>
+
+    <!-- Settings section blurbs -->
+    <string name="settings_wakeword_blurb">Die Phrase, auf die Ari hört. „Hey Jarvis“ ist das ursprüngliche microWakeWord-Modell und als Alternative enthalten.</string>
+    <string name="settings_wakeword_recommended">%1$s (empfohlen)</string>
+    <string name="settings_wake_speech_check_title">Aktivierungen ohne Sprache ignorieren</string>
+    <string name="settings_wake_speech_check_blurb">Ari öffnet sich nur, wenn kurz davor eine Stimme zu hören war. So lösen Klopfen, Brummen oder Summen es nicht aus. Schalt es aus, falls Ari dich nicht mehr hört.</string>
+    <string name="settings_wakeword_sensitivity_blurb">Empfindlichkeit — wie schnell Ari auf deine Stimme reagiert. Wenn Ari zu oft irrtümlich angeht, stell sie niedriger. Wenn es dich überhört, stell sie höher.</string>
+    <string name="sensitivity_tuning_title">Empfindlichkeit abstimmen</string>
+    <string name="sensitivity_tuning_blurb">Ari bittet dich, ein paar Sätze zu sagen — mal das Aktivierungswort, mal andere. Die anderen sind besonders wichtig: Sie zeigen Ari, was es ignorieren soll. Mach es einmal für alle im Haushalt.</string>
+    <string name="sensitivity_tuning_quiet_advice">Am besten an einem recht ruhigen Ort. Eine Spülmaschine oder Gespräche im Nebenzimmer sind okay, Musik im selben Raum nicht.</string>
+    <string name="sensitivity_tuning_start">Start</string>
+    <string name="sensitivity_tuning_add_session">Weitere Person hinzufügen</string>
+    <string name="sensitivity_tuning_warmup">Höre Raumgeräusche…</string>
+    <string name="sensitivity_tuning_warmup_caption">Start in %1$d</string>
+    <string name="sensitivity_tuning_get_ready">Mach dich bereit zu sagen…</string>
+    <string name="sensitivity_tuning_say_it">Jetzt sagen</string>
+    <string name="sensitivity_tuning_attempt">%1$d von %2$d</string>
+    <string name="sensitivity_tuning_scoring">Werte aus…</string>
+    <string name="sensitivity_tuning_prompt_phrase">Hey Ari</string>
+    <string name="sensitivity_tuning_decoy_hey_harry">Hey Harry</string>
+    <string name="sensitivity_tuning_decoy_hey_there">Hey du</string>
+    <string name="sensitivity_tuning_decoy_okay_already">Okay, schon gut</string>
+    <string name="sensitivity_tuning_decoy_hey_are_you">Hey, bist du bereit?</string>
+    <string name="sensitivity_tuning_decoy_whats_the_time">Wie spät ist es?</string>
+    <string name="sensitivity_tuning_decoy_put_the_kettle_on">Setz den Wasserkocher auf</string>
+    <string name="sensitivity_tuning_decoy_see_you_tomorrow">Bis morgen</string>
+    <string name="sensitivity_tuning_decoy_where_did_i_put">Wo habe ich meine Schlüssel hingelegt?</string>
+    <string name="sensitivity_tuning_result">Empfindlichkeit für dieses Handy abgestimmt</string>
+    <string name="sensitivity_tuning_result_detail">Ari hat das Aktivierungswort %1$d von %2$d Mal erkannt und alles andere ignoriert. Eine Einstellung für alle — füge weitere Personen hinzu, und Ari behält die strengste Einstellung für euch alle.</string>
+    <string name="sensitivity_tuning_overlapping">Ari kann dein Aktivierungswort nicht zuverlässig von normaler Sprache unterscheiden. Es hat die strengste sinnvolle Stufe gewählt, aber hier stößt das Modell an seine Grenzen — Aufnahmen im Debug-Bereich helfen es zu verbessern.</string>
+    <string name="sensitivity_tuning_normal_use_title">Empfindlichkeit im Alltag anpassen</string>
+    <string name="sensitivity_tuning_normal_use_blurb">Sehr empfohlen. Ari passt seine Empfindlichkeit während der Nutzung selbst an, damit es mit mehr Räumen und Stimmen klarkommt. Es zählt nur Fehlaktivierungen — es werden keine Aufnahmen gespeichert und nichts gesendet.</string>
+    <string name="sensitivity_tuning_manual_heading">Oder selbst wählen</string>
+
+    <string name="false_wake_advice_title">Wacht zu leicht auf</string>
+    <string name="false_wake_advice_step_body">Ari steht gerade auf %1$s. Eine niedrigere Empfindlichkeit ist die schnellste Lösung, und du kannst es jederzeit wieder ändern.</string>
+    <string name="false_wake_advice_step_action">Auf %1$s wechseln</string>
+    <string name="false_wake_advice_tighten_body">Ari ist schon auf der strengsten Stufe, deshalb macht es die Einstellung selbst etwas strenger. Falls es jemanden nicht mehr hört, fragt Ari in ein paar Tagen nach.</string>
+    <string name="false_wake_advice_tighten_action">Für mich anpassen</string>
+    <string name="false_wake_advice_exhausted_body">Strenger geht es sinnvoll nicht mehr. Weiter zu senken würde Ari nur tauber machen — das ist eine Grenze des Modells, nicht der Einstellung.</string>
+    <string name="false_wake_advice_step_done">Ari steht jetzt auf %1$s.</string>
+    <string name="false_wake_advice_tighten_done">Ari ist jetzt etwas weniger empfindlich.</string>
+    <string name="false_wake_advice_ignore">So lassen</string>
+    <string name="false_wake_advice_close">Schließen</string>
+    <string name="false_wake_advice_review_body">Ari hat sich am %1$s etwas unempfindlicher gestellt, weil es ständig ohne Grund aufgewacht ist. Hört es euch noch alle?</string>
+    <string name="false_wake_advice_review_keep">Ja, passt so</string>
+    <string name="false_wake_advice_review_undo">Nein, zurücksetzen</string>
+
+    <string name="notif_channel_wake_tuning_name">Aktivierungswort-Empfindlichkeit</string>
+    <string name="notif_channel_wake_tuning_description">Meldet sich, wenn Ari ständig grundlos aufwacht, und fragt nach einer Anpassung noch einmal nach.</string>
+    <string name="notif_false_wake_burst_title">Ari wacht ständig von selbst auf</string>
+    <string name="notif_ladder_review_title">Hört Ari dich noch gut?</string>
+    <string name="notif_ladder_review_text">Es hat sich vor ein paar Tagen unempfindlicher gestellt. Tippe, um das zu bestätigen.</string>
+    <string name="settings_wakeword_tune">Empfindlichkeit auf unsere Stimmen abstimmen</string>
+    <string name="wakeword_sensitivity_high_label">Hoch</string>
+    <string name="wakeword_sensitivity_high_description">Reagiert deutlich schneller. Gut, wenn Ari jemanden überhört.</string>
+    <string name="wakeword_sensitivity_medium_label">Mittel</string>
+    <string name="wakeword_sensitivity_medium_description">Empfohlen. Passt für die meisten Stimmen und Räume.</string>
+    <string name="wakeword_sensitivity_low_label">Niedrig</string>
+    <string name="wakeword_sensitivity_low_description">Am strengsten. Gut, wenn Ari zu oft grundlos aufwacht.</string>
+    <string name="settings_wake_capture_title">Fehlaktivierungs-Audio behalten</string>
+    <string name="settings_wake_capture_blurb">Speichert die Aufnahme, wenn Ari auf etwas reagiert hat, das du nicht gesagt hast, damit das Aktivierungswort verbessert werden kann. Bleibt auf diesem Gerät (max. 50 Clips pro Kategorie).</string>
+    <plurals name="settings_capture_stats">
+        <item quantity="one">%1$d Clip · %2$s</item>
+        <item quantity="other">%1$d Clips · %2$s</item>
+    </plurals>
+    <string name="settings_capture_empty">Noch keine Clips gespeichert.</string>
+    <string name="settings_capture_delete">Alle Clips löschen</string>
+    <string name="settings_capture_export">Clips exportieren</string>
+    <string name="settings_wake_capture_export_chooser">Aktivierungswort-Clips exportieren</string>
+    <string name="settings_utterance_capture_title">Befehlsaufnahmen behalten</string>
+    <string name="settings_utterance_capture_blurb">Speichert alles, was du zu Ari sagst, zusammen mit den Transkripten, damit Hörfehler nachvollzogen werden können. Bleibt auf diesem Gerät (max. 100 Clips).</string>
+    <string name="settings_utterance_capture_export_chooser">Befehlsaufnahmen exportieren</string>
+    <string name="settings_stt_models_blurb">Sprachmodelle für deine Sprache. Einmal herunterladen, danach komplett offline.</string>
+    <string name="settings_stt_model_recommended">%1$s (empfohlen)</string>
+    <string name="settings_language_blurb">Die Sprache, in der Ari zuhört und spricht. Beim Wechseln werden Antworten und App-Oberfläche umgestellt — ggf. musst du unten ein passendes Spracherkennungsmodell wählen.</string>
+    <string name="settings_stt_mode_on_device_title">Auf dem Gerät</string>
+    <string name="settings_stt_mode_on_device_blurb">Transkribiert auf deinem Handy. Funktioniert offline.</string>
+    <string name="settings_stt_mode_openai_title">OpenAI</string>
+    <string name="settings_stt_mode_openai_blurb">Am genauesten. Braucht einen API-Schlüssel und Internet.</string>
+    <string name="settings_stt_mode_self_hosted_title">Selbst gehostetes Whisper</string>
+    <string name="settings_stt_mode_self_hosted_blurb">Dein eigener Server. Genau, und dein Audio bleibt in deinem Netzwerk.</string>
+    <string name="settings_stt_mode_service_title">Sprachdienst des Handys</string>
+    <string name="settings_stt_mode_service_blurb">Eine installierte Spracherkennungs-App, z. B. Marmalade STT.</string>
+    <string name="settings_stt_service_blurb">Ari übergibt der App die eigene Aufnahme, damit nichts verloren geht. Die App muss das unterstützen — Googles Sprachdienste tun das nicht. Ob Audio das Handy verlässt, hängt von der App ab.</string>
+    <string name="settings_stt_service_none">Keine Spracherkennungs-App installiert. Marmalade STT auf F-Droid funktioniert mit Ari.</string>
+    <string name="settings_stt_openai_blurb">Füg deinen OpenAI-API-Schlüssel ein. Mehr ist nicht nötig.</string>
+    <string name="settings_stt_self_hosted_blurb">Jeder OpenAI-kompatible Transkriptions-Endpunkt — whisper.cpp, faster-whisper oder das Whisper-Add-on von Home Assistant.</string>
+    <string name="settings_stt_cloud_endpoint_label">Endpunkt-URL</string>
+    <string name="settings_stt_cloud_model_label">Modellname</string>
+    <string name="settings_stt_cloud_api_key_label">API-Schlüssel</string>
+    <string name="settings_stt_cloud_api_key_hint_required">Erforderlich. Erstelle einen in deinem OpenAI-Konto.</string>
+    <string name="settings_stt_cloud_api_key_hint_optional">Optional. Die meisten selbst gehosteten Server brauchen keinen.</string>
+    <string name="settings_start_on_boot_title">Ari beim Start ausführen</string>
+    <string name="settings_start_on_boot_blurb">Nach dem Neustart hört Ari automatisch auf das Aktivierungswort. Verbraucht etwas mehr Akku — lass es aus, wenn du Ari lieber manuell startest.</string>
+    <string name="settings_pure_black_title">Tiefschwarz im Dunkelmodus</string>
+    <string name="settings_pure_black_blurb">Im Dunkelmodus nutzt Ari einen rein schwarzen Hintergrund. Auf OLED-Displays schaltet das Pixel aus und spart etwas Akku.</string>
+    <string name="settings_default_assistant_title">Standard-Sprachassistent</string>
+    <string name="settings_default_assistant_blurb">Lege Ari als Standard-Assistenten fest, um es über die Assistenten-Geste aufzurufen (Home- oder Power-Taste gedrückt halten).</string>
+    <string name="settings_backup_title">Einstellungen sichern</string>
+    <string name="settings_backup_blurb">Speichere deine Einstellungen und genutzten Skills in einer Datei oder lade sie daraus. API-Schlüssel und Anmeldungen werden nicht mit gespeichert.</string>
+    <string name="settings_backup_export">Exportieren</string>
+    <string name="settings_backup_import">Importieren</string>
+    <string name="settings_backup_exported">Einstellungen exportiert</string>
+    <string name="settings_backup_export_failed">Einstellungsdatei konnte nicht gespeichert werden</string>
+    <string name="settings_import_working">Importiere Einstellungen…</string>
+    <string name="settings_import_done_title">Einstellungen importiert</string>
+    <string name="settings_import_done_secrets">API-Schlüssel und Anmeldungen stehen nicht in der Datei. Trag sie in den Einstellungen der jeweiligen Skills neu ein.</string>
+    <string name="settings_import_done_downloads">Lädt im Hintergrund: %1$s</string>
+    <string name="settings_import_done_failed_skills">Diese Skills konnten nicht installiert werden. Versuch es erneut unter Skills: %1$s</string>
+    <string name="settings_import_restart">Ari neu starten</string>
+    <string name="settings_import_failed_title">Einstellungen konnten nicht importiert werden</string>
+    <string name="settings_import_not_an_export">Diese Datei ist kein Ari-Einstellungsexport.</string>
+    <string name="settings_import_from_newer">Diese Datei stammt aus einer neueren Version von Ari. Aktualisiere Ari und versuch es noch einmal.</string>
+    <string name="settings_import_unreadable">Diese Datei konnte nicht gelesen werden.</string>
+    <string name="settings_llm_none_blurb">Ari reagiert nur auf Befehle, die genau zu Skill-Schlüsselwörtern passen.</string>
+    <string name="settings_llm_builtin_blurb">Ari nutzt lokale Modelle auf deinem Gerät. Kein Internet nötig, und Daten verlassen das Gerät nie.</string>
+    <string name="settings_llm_choice_blurb">Wähle, wie Ari allgemeine Fragen beantwortet, wenn kein Skill passt.</string>
+    <string name="settings_llm_cloud_nudge_title">Lieber ein Cloud-Assistent?</string>
+    <string name="settings_llm_cloud_nudge_body">Installiere einen Cloud-Assistenten-Skill (ChatGPT, Claude, Gemini usw.) im Skill-Browser, um ihn hier auszuwählen.</string>
+    <string name="settings_llm_cloud_privacy">Deine Fragen werden an einen Drittanbieter-Server gesendet.</string>
+    <string name="settings_llm_model_picker_blurb">Wähle ein Modell.</string>
+    <string name="settings_llm_model_picker_memory">Wähle ein Modell. Dein Handy hat %1$d GB Arbeitsspeicher.</string>
+    <string name="llm_model_recommended">%1$s (empfohlen)</string>
+    <string name="llm_memory_tight">%1$s, andere Apps könnten geschlossen werden</string>
+    <string name="llm_memory_too_big">%1$s, braucht ein Handy mit %2$d GB RAM</string>
+    <string name="llm_download_size">Download-Größe</string>
+    <string name="llm_size_installed">%1$s (%2$s installiert)</string>
+    <string name="llm_memory_use">Arbeitsspeicher beim Antworten</string>
+    <string name="llm_speed">Tempo: %1$d von %2$d</string>
+    <string name="llm_accuracy">Genauigkeit: %1$d von %2$d</string>
+    <string name="llm_legend_size">Größe</string>
+    <string name="llm_legend_memory">Speicher</string>
+    <string name="llm_legend_speed">Tempo</string>
+    <string name="llm_legend_accuracy">Genauigkeit</string>
+    <string name="llm_tight_dialog_title">%1$s herunterladen?</string>
+    <string name="llm_tight_dialog_body">%1$s benötigt beim Antworten rund %2$s der %3$d GB Arbeitsspeicher dieses Handys. Andere Apps könnten geschlossen werden und Antworten können langsam sein.</string>
+    <string name="llm_tight_dialog_confirm">Trotzdem herunterladen</string>
+    <string name="settings_last_download_failed">Letzter Download fehlgeschlagen: %1$s</string>
+
+    <!-- Listening modes -->
+    <string name="listening_mode_always_label">Immer</string>
+    <string name="listening_mode_always_blurb">Ari hört rund um die Uhr zu. Reagiert am schnellsten, verbraucht aber am meisten — etwa 15 % Akku pro Tag.</string>
+    <string name="listening_mode_never_label">Nie</string>
+    <string name="listening_mode_never_blurb">Ari öffnet das Mikrofon nie von selbst. Starte es über die Mikrofontaste, die Assistenten-Geste oder eine Headset-Taste.</string>
+    <string name="listening_mode_custom_label">Benutzerdefiniert</string>
+    <string name="listening_mode_custom_blurb">Ari hört zu, sobald eine deiner gewählten Bedingungen zutrifft.</string>
+
+    <!-- Place fence source. Only shown where Play Services is sandboxed. -->
+    <string name="place_fences_title">Wie Orte erkannt werden</string>
+    <string name="place_fences_blurb">Play Services läuft auf diesem Gerät in einer Sandbox, sodass die Standortbestimmung zu ungenau sein kann. Beide Methoden geben Ari zwei Chancen, es zu bemerken.</string>
+    <string name="place_fences_play_label">Play Services</string>
+    <string name="place_fences_play_blurb">Nutzt Google Play Services für den Standort. Spart Akku und findet den Standort schneller.</string>
+    <string name="place_fences_platform_label">Android-Standard</string>
+    <string name="place_fences_platform_blurb">Nutzt keine Google Play Services. Prüft den Standort alle fünf Minuten über WLAN und Mobilfunk, nie per GPS.</string>
+    <string name="place_fences_both_label">Beide</string>
+    <string name="place_fences_both_blurb">Registriert beide und reagiert auf die schnellere Erkennung. Auf diesem Gerät empfohlen.</string>
+    <string name="listening_condition_screen_label">Bildschirm ist an</string>
+    <string name="listening_condition_screen_blurb">Hört zu, während du das Handy nutzt. Spart am meisten Akku — die meiste Zeit ist der Bildschirm aus.</string>
+    <string name="listening_condition_charging_label">Beim Laden</string>
+    <string name="listening_condition_charging_blurb">Hört zu, sobald das Handy am Strom hängt. Kostet keinen Akku.</string>
+    <string name="listening_condition_headset_label">Headset verbunden</string>
+    <string name="listening_condition_headset_blurb">Hört zu, während Kopfhörer, Earbuds oder eine Freisprechanlage verbunden sind.</string>
+    <string name="listening_condition_schedule_label">Nach Zeitplan</string>
+    <string name="listening_condition_schedule_blurb">Hört zu den von dir gewählten Zeiten zu.</string>
+    <string name="listening_condition_place_label">An bestimmten Orten</string>
+    <string name="listening_condition_place_blurb">Hört zu, wenn du zu Hause, bei der Arbeit oder an einem anderen gespeicherten Ort bist.</string>
+    <string name="listening_standby_no_conditions">Noch keine Zuhör-Bedingungen gewählt</string>
+    <string name="listening_standby_screen_off">Ari hört zu, sobald der Bildschirm an ist</string>
+    <string name="listening_standby_not_charging">Ari hört zu, sobald du es lädst</string>
+    <string name="listening_standby_no_headset">Ari hört zu, sobald ein Headset verbunden ist</string>
+    <string name="listening_standby_outside_schedule">Ari hört während deiner Zeitpläne zu</string>
+    <string name="listening_standby_away_from_places">Ari hört an deinen gespeicherten Orten zu</string>
+    <string name="listening_standby_multiple">Wartet auf eine deiner Zuhör-Bedingungen</string>
+    <string name="listening_active_always">Immer an</string>
+    <string name="listening_active_screen">Bildschirm an</string>
+    <string name="listening_active_charging">Lädt</string>
+    <string name="listening_active_headset">Headset</string>
+    <string name="listening_active_schedule">Zeitplan</string>
+    <string name="listening_active_place">bei %1$s</string>
+    <string name="settings_listening_blurb">Leg fest, wann Ari das Mikrofon öffnen darf. Dauerhaftes Zuhören reagiert am schnellsten, verbraucht aber auch am meisten Akku.</string>
+    <string name="settings_listening_conditions_header">Zuhören, wenn…</string>
+    <string name="settings_listening_no_conditions_notice">Keine Bedingungen gewählt — Ari hört gar nicht zu, bis du mindestens eine aktivierst.</string>
+    <plurals name="settings_listening_schedule_count">
+        <item quantity="one">%1$d Zeitplan</item>
+        <item quantity="other">%1$d Zeitpläne</item>
+    </plurals>
+    <plurals name="settings_listening_place_count">
+        <item quantity="one">%1$d Ort</item>
+        <item quantity="other">%1$d Orte</item>
+    </plurals>
+    <string name="settings_listening_schedules_title">Zeitpläne</string>
+    <string name="settings_listening_schedules_blurb">Ari hört in allen diesen Zeitfenstern zu. Füge so viele hinzu, wie du brauchst.</string>
+    <string name="settings_listening_schedules_empty">Noch keine Zeitpläne.</string>
+    <string name="settings_listening_schedule_add">Zeitplan hinzufügen</string>
+    <string name="settings_listening_schedule_edit">Zeitplan bearbeiten</string>
+    <string name="settings_listening_schedule_days_label">Tage</string>
+    <string name="settings_listening_schedule_hours_label">Uhrzeiten</string>
+    <string name="settings_listening_schedule_overnight_note">Dieses Zeitfenster geht über Mitternacht.</string>
+    <string name="settings_listening_schedule_same_time_error">Start- und Endzeit dürfen nicht gleich sein.</string>
+    <string name="settings_listening_places_title">Orte</string>
+    <string name="settings_listening_places_blurb">Ari hört zu, sobald du an einem dieser Orte bist. Füge so viele hinzu, wie du brauchst.</string>
+    <string name="settings_listening_places_empty">Noch keine Orte.</string>
+    <string name="settings_listening_places_no_play_services">Auf diesem Gerät sind keine Google Play Services verfügbar, daher funktioniert ortsbasiertes Zuhören nicht.</string>
+    <string name="settings_listening_places_need_fine_location">Orte brauchen einen genauen Standort, um deine Ankunft zu erkennen.</string>
+    <string name="settings_listening_places_need_background_location">Orte müssen deinen Standort auch im Hintergrund prüfen — Android nennt das „%1$s“. Tippe unten und wähle es auf dem nächsten Bildschirm aus.</string>
+    <string name="settings_listening_places_need_background_location_unnamed">Orte müssen deinen Standort auch im Hintergrund prüfen. Tippe unten und wähle die Option, die den Standort immer erlaubt.</string>
+    <string name="settings_listening_place_add">Ort hinzufügen</string>
+    <string name="settings_listening_place_edit">Ort bearbeiten</string>
+    <string name="settings_listening_place_name_label">Name</string>
+    <string name="settings_listening_place_map_hint">Tippe auf die Karte, um die Mitte zu setzen, oder zieh den Kreis.</string>
+    <string name="settings_listening_place_radius">%1$d m Radius</string>
+    <string name="action_grant">Erteilen</string>
+
+    <!-- Skill settings panel — calendar / tasks permission buttons -->
+    <string name="skill_panel_allow_calendar">Kalenderzugriff erlauben</string>
+    <string name="skill_panel_no_calendars">Keine beschreibbaren Kalender auf diesem Gerät gefunden.</string>
+    <string name="skill_panel_allow_tasks">Aufgabenzugriff erlauben</string>
+    <string name="skill_panel_browse_more">Im Store nach weiteren suchen</string>
+    <string name="skill_panel_refresh_after_install">Ich habe eine installiert — aktualisieren</string>
+    <string name="skill_panel_enter_deps_first">Füll zuerst die Felder oben aus.</string>
+    <string name="skill_panel_checking">Prüfe…</string>
+
+    <!-- Cloud speech-to-text failures -->
+    <string name="stt_cloud_error_not_configured">Kein Transkriptionsserver eingerichtet. Trag einen in den Einstellungen ein.</string>
+    <string name="stt_cloud_error_network">Transkriptionsserver nicht erreichbar.</string>
+    <string name="stt_cloud_error_auth">Der Transkriptionsserver hat den API-Schlüssel abgelehnt.</string>
+    <string name="stt_cloud_error_server">Der Transkriptionsserver hat einen Fehler gemeldet.</string>
+    <string name="stt_cloud_error_empty">Ich konnte darin keine Sprache erkennen.</string>
+    <string name="stt_service_error_refused">Diese Sprach-App nimmt kein Audio von Ari an. Wähle eine andere in den Einstellungen.</string>
+    <string name="stt_service_error_failed">Die Sprach-App konnte das nicht transkribieren.</string>
+    <string name="skill_panel_retry">Nochmal versuchen</string>
+    <string name="skill_panel_no_options">Keine Optionen gefunden.</string>
+    <string name="skill_panel_query_failed">Anfrage konnte nicht abgeschlossen werden.</string>
+    <string name="skill_panel_action_failed">Aktion fehlgeschlagen</string>
+    <string name="skill_panel_calendar_permission_blurb">Kalenderzugriff wird benötigt, um deine Kalender aufzulisten und Termine zu speichern.</string>
+    <string name="skill_panel_tasks_permission_blurb">Zugriff auf deine Aufgaben-App wird benötigt, um Listen anzuzeigen und Aufgaben zu speichern.</string>
+    <string name="skill_panel_no_tasks_app_title">Keine kompatible Aufgaben-App</string>
+    <string name="skill_panel_no_tasks_app_body">Skills für Aufgaben brauchen eine App, die ihre Listen mit Ari teilt. Tasks.org (ab Version 15.12) und OpenTasks können das.</string>
+
+    <!-- TTS settings page -->
+    <string name="tts_language_label">Sprache</string>
+    <string name="tts_chip_on_device">Auf dem Gerät</string>
+    <string name="tts_chip_cloud">Cloud</string>
+    <string name="tts_chip_cloud_only">Nur Cloud</string>
+    <string name="tts_preview_voice_description">Stimme anhören</string>
+    <string name="tts_blurb">Wähle die Stimme, mit der Ari spricht. Wähle eine Sprache und dann eine Stimme. Tippe auf das Lautsprechersymbol für eine Vorschau.</string>
+    <string name="tts_system_default_title">Systemstandard</string>
+    <string name="tts_system_default_desc">Nutzt die Standardstimme deines Geräts</string>
+    <string name="tts_no_voices">Noch keine Stimmen verfügbar. Sie sollten gleich erscheinen.</string>
+
+    <!-- Assistant settings page -->
+    <string name="assistant_browse_skills">Skills entdecken</string>
+
+    <!-- Skills screen -->
+    <string name="skills_clear_filter_description">Filter löschen</string>
+
+    <!-- Notification channels -->
+    <string name="notif_channel_background_name">Hintergrund-Updates</string>
+    <string name="notif_channel_background_description">Dauerhafter Status von Skills (Timer, Downloads, …)</string>
+    <string name="notif_channel_important_name">Wichtige Updates</string>
+    <string name="card_status_remaining">Verbleibend</string>
+    <string name="card_status_ringing">Klingelt</string>
+    <string name="card_status_done">Fertig</string>
+    <string name="card_action_stop">Stopp</string>
+    <string name="alert_fired_at">Ausgelöst um %1$s</string>
+    <string name="alert_action_dismiss">Schließen</string>
+    <string name="notif_channel_important_description">Wichtige Meldungen von Skills, die du sehen solltest</string>
+    <string name="notif_channel_alerts_name">Alarme</string>
+    <string name="notif_channel_alerts_description">Von Skills ausgelöste Alarme (Timer, Wecker usw.)</string>
+    <string name="notif_channel_alerts_ringing_name">Alarme ohne genaue Alarme</string>
+    <string name="notif_channel_alerts_ringing_description">Klingelt, wenn Ari keine genauen Alarme und Erinnerungen setzen darf</string>
+    <string name="notif_channel_handoff_name">Übergabe</string>
+    <string name="notif_channel_handoff_description">Unterhaltungen, die deine anderen Geräte an dieses Handy übergeben</string>
+    <string name="notif_channel_moved_name">Verschobene Wecker und Timer</string>
+    <string name="notif_channel_moved_description">Wecker und Timer, die ein gekoppelter Computer an dieses Handy verschiebt</string>
+    <string name="notif_channel_wake_listening_name">Aktivierungswort-Überwachung</string>
+    <string name="notif_channel_wake_listening_description">Dauerhafte Benachrichtigung, solange Ari auf das Aktivierungswort hört</string>
+    <string name="notif_channel_wake_detected_name">Aktivierungswort erkannt</string>
+    <string name="notif_channel_wake_detected_description">Meldung, wenn Ari das Aktivierungswort gehört hat</string>
+    <string name="notif_channel_boot_name">Beim Systemstart starten</string>
+    <string name="notif_channel_boot_description">Wird angezeigt, wenn Ari nach dem Neustart deinen Tipp zum Zuhören braucht</string>
+    <string name="notif_channel_model_updates_name">Modell-Updates</string>
+    <string name="notif_channel_model_updates_description">Benachrichtigt dich, wenn Updates für lokale Modelle verfügbar sind.</string>
+    <string name="notif_channel_model_downloads_name">Modell-Downloads</string>
+    <string name="notif_channel_model_downloads_description">Zeigt den Fortschritt beim Herunterladen eines lokalen Modells an.</string>
+    <string name="notif_model_download_title">Lade %1$s herunter</string>
+    <string name="notif_model_download_progress">%1$s von %2$s</string>
+    <string name="notif_channel_skill_updates_name">Skill-Updates</string>
+    <string name="notif_channel_skill_updates_description">Benachrichtigt dich, wenn Updates für installierte Skills verfügbar sind.</string>
+    <string name="notif_channel_report_replies_name">Antworten auf Fehlerberichte</string>
+    <string name="notif_channel_report_replies_description">Benachrichtigt dich, wenn jemand auf einen deiner Fehlerberichte antwortet.</string>
+    <string name="notif_report_reply_title">Neue Antwort auf deinen Fehlerbericht</string>
+
+    <!-- Notification content -->
+    <string name="notif_skill_updates_open_to_review">Öffne Ari zum Prüfen und Installieren.</string>
+    <string name="notif_model_updates_open_to_review_with_body">Öffne Ari zum Prüfen und Installieren. (%1$s)</string>
+    <string name="notif_model_updates_open_to_review_big">Öffne Ari zum Prüfen und Installieren.\n%1$s</string>
+    <string name="notif_alert_expired">Abgelaufen, während dein Gerät aus war</string>
+    <string name="notif_wake_couldnt_open_title">Ari konnte nicht geöffnet werden</string>
+    <string name="notif_wake_couldnt_open_text">Tippe, um Ari das Öffnen vom Sperrbildschirm zu erlauben</string>
+    <string name="notif_wake_listening_title">Ari</string>
+    <string name="notif_wake_listening_plain">Hört zu</string>
+    <string name="notif_wake_listening_reasons">Hört zu [%1$s]</string>
+    <string name="notif_wake_standby_title">Ari — bereit</string>
+    <string name="notif_wake_stop_action">Zuhören stoppen</string>
+    <string name="notif_boot_couldnt_start_title">Ari konnte nicht zuhören</string>
+    <string name="notif_boot_tap_to_fix">Zum Beheben tippen: %1$s</string>
+    <string name="notif_boot_tap_to_fix_big">Ari soll beim Systemstart zuhören, aber Folgendes fehlt noch: %1$s. Tippe, um Ari zu öffnen.</string>
+    <string name="notif_boot_idle_title">Ari</string>
+    <string name="notif_boot_idle_text">Tippen, um das Zuhören zu starten</string>
+
+    <string name="voice_no_speech_model">Kein Sprachmodell installiert</string>
+
+    <string name="media_listener_label">Ari-Mediensteuerung</string>
+
+    <string name="media_paused">Pausiert.</string>
+    <string name="media_resumed">Wird fortgesetzt.</string>
+    <string name="media_next">Übersprungen.</string>
+    <string name="media_previous">Zurück.</string>
+    <string name="media_stopped">Gestoppt.</string>
+    <string name="media_volume_set">Lautstärke auf %d%% gesetzt.</string>
+    <string name="media_muted">Stummgeschaltet.</string>
+    <string name="media_unmuted">Ton an.</string>
+    <string name="media_nothing_playing">Gerade läuft nichts.</string>
+    <string name="media_needs_permission">Um die Wiedergabe zu steuern, brauche ich Medienzugriff. Ich öffne die Einstellungen.</string>
+
+    <!-- Frontend-authored conversation replies -->
+    <string name="action_reply_not_understood">Diese Aktion konnte ich nicht verstehen.</string>
+    <string name="action_reply_navigate_no_maps">Ich konnte keine Karten-App finden.</string>
+    <string name="action_reply_replied_to">An %1$s gesendet.</string>
+    <string name="action_reply_no_live_thread">Es ist gerade keine Unterhaltung offen, auf die ich antworten könnte.</string>
+    <string name="action_reply_which_thread">Du hast mehrere offen — %1$s. Wen meinst du?</string>
+    <string name="action_reply_needs_notification_access">Ich brauche Benachrichtigungszugriff, um auf Nachrichten zu antworten.</string>
+    <string name="action_reply_reply_failed">Die Antwort konnte nicht gesendet werden.</string>
+    <string name="action_reply_message_sent">Deine Nachricht an %1$s wurde gesendet.</string>
+    <string name="action_reply_message_sent_generic">Deine Nachricht wurde gesendet.</string>
+    <string name="action_reply_message_ready_to_send">Bereit für %1$s — tipp einfach auf Senden.</string>
+    <string name="action_reply_message_prepared">Deine Nachricht ist in %1$s bereit.</string>
+    <string name="action_reply_message_prepared_to">Deine Nachricht ist in %1$s bereit — wähle %2$s zum Senden.</string>
+    <string name="action_reply_message_prepared_chooser">Deine Nachricht ist bereit — wähle, womit du sie senden willst.</string>
+    <string name="action_reply_message_not_installed">Du hast %1$s nicht installiert.</string>
+    <string name="action_reply_message_failed">Ich konnte die Nachricht nicht vorbereiten.</string>
+    <string name="action_reply_message_hands_free_offer">Mach mich zu deinem Standard-Assistenten, dann kann ich Nachrichten ganz ohne Tippen senden.</string>
+    <string name="action_reply_alarm_no_clock">Ich konnte keine Uhr-App finden.</string>
+    <string name="action_reply_open_what">Was möchtest du öffnen?</string>
+    <string name="action_reply_open_opening">Öffne %1$s.</string>
+    <string name="action_reply_open_not_found">Ich konnte keine App namens %1$s finden.</string>
+    <string name="action_reply_open_failed">Ich konnte %1$s nicht öffnen: %2$s.</string>
+    <string name="action_reply_search_what">Wonach soll ich suchen?</string>
+    <string name="action_reply_search_searching">Suche nach %1$s.</string>
+    <string name="action_reply_search_failed">Ich konnte nicht suchen: %1$s.</string>
+    <string name="action_reply_play_what">Was soll ich abspielen?</string>
+    <string name="action_reply_play_playing_on">Spiele %1$s auf %2$s.</string>
+    <string name="action_reply_play_playing">Spiele %1$s.</string>
+    <string name="action_reply_play_results">Hier sind Ergebnisse für %1$s auf %2$s.</string>
+    <string name="action_reply_play_not_installed">Du hast %1$s nicht installiert.</string>
+    <string name="action_reply_play_no_music_app">Ich konnte keine Musik-App finden.</string>
+    <string name="action_reply_play_failed">Ich konnte das nicht abspielen: %1$s.</string>
+    <string name="action_reply_open_url_opening">Öffne den Link.</string>
+    <string name="action_reply_open_url_failed">Ich konnte den Link nicht öffnen.</string>
+
+    <string-array name="please_wait_phrases">
+        <item>Einen Moment…</item>
+        <item>Sekunde…</item>
+        <item>Kurz warten…</item>
+        <item>Gleich…</item>
+        <item>Gib mir einen Moment…</item>
+    </string-array>
+    <string-array name="please_repeat_phrases">
+        <item>Entschuldigung, wie war das?</item>
+        <item>Kannst du das nochmal sagen?</item>
+        <item>Sorry, das habe ich nicht verstanden — nochmal?</item>
+        <item>Nochmal bitte?</item>
+    </string-array>
+
+    <!-- Adaptive empty state -->
+    <string name="empty_chip_remember_name">Merk dir meinen Namen</string>
+    <string name="empty_firstrun_title">Hi, ich bin Ari 👋</string>
+    <string name="empty_firstrun_body">Ich bin gerade noch ziemlich leer. Füge ein paar Skills hinzu, dann werde ich richtig nützlich.</string>
+    <string name="empty_firstrun_cta">Skills entdecken</string>
+    <string name="empty_firstrun_or">…oder schreib einfach unten los — ich kann sofort chatten und Fragen beantworten.</string>
+    <string name="empty_greeting_anon">Hi, ich bin Ari</string>
+    <string name="empty_greeting_morning">Guten Morgen, %1$s</string>
+    <string name="empty_greeting_afternoon">Guten Tag, %1$s</string>
+    <string name="empty_greeting_evening">Guten Abend, %1$s</string>
+    <string name="empty_setup_sub">Frag mich etwas oder probier…</string>
+
+    <!-- Accessibility labels -->
+    <string name="msg_source_typed">Getippte Nachricht</string>
+    <string name="msg_source_voice">Sprachnachricht</string>
+
+    <!-- On-device model names -->
+    <string name="model_stt_kroko_name">Englisches Sprachmodell</string>
+    <string name="model_stt_kroko_desc">Kroko, 71 MB. Funktioniert offline.</string>
+    <string name="model_stt_whisper_turbo_name">Mehrsprachiges Sprachmodell</string>
+    <string name="model_stt_whisper_turbo_desc">Whisper Turbo, 1 GB. Funktioniert offline, 99 Sprachen.</string>
+    <string name="model_stt_parakeet_ultra_name">Europäisches Sprachmodell</string>
+    <string name="model_stt_parakeet_ultra_desc">Parakeet Ultra, 671 MB. Funktioniert offline, 25 europäische Sprachen. Der Text erscheint, sobald du fertig bist.</string>
+    <string name="model_llm_small_name">Klein (Gemma 3 1B)</string>
+    <string name="model_llm_medium_name">Mittel (Gemma 4 E2B)</string>
+    <string name="model_llm_large_name">Groß (Gemma 4 E4B)</string>
+    <string name="settings_llm_gpu_title">GPU verwenden</string>
+    <string name="settings_llm_gpu_summary">Experimentell. Führt den lokalen Assistenten auf dem Grafikchip aus. Kann schneller antworten, braucht aber länger zum Laden und fällt bei Problemen auf die CPU zurück.</string>
+    <string name="settings_handoff_title">Cloud-Assistenten fragen</string>
+    <string name="settings_handoff_summary">Wenn der lokale Assistent nicht weiterweiß oder Live-Daten nötig sind, bietet Ari an, %1$s zu fragen.</string>
+    <string name="settings_handoff_no_key">Füg einem Cloud-Assistenten wie ChatGPT, Claude oder Gemini einen API-Schlüssel hinzu, um das zu nutzen.</string>
+    <string name="model_status_downloaded">Heruntergeladen</string>
+    <string name="message_menu_copy">Kopieren</string>
+    <string name="message_menu_copy_markdown">Als Markdown kopieren</string>
+    <string name="message_menu_read_aloud">Vorlesen</string>
+    <string name="message_menu_report">Melden</string>
+    <string name="report_title">Diese Antwort melden</string>
+    <string name="report_body">Das geht an das Ari-Team. Nichts wird gesendet, bis du auf Senden tippst — nur das unten Angezeigte verlässt dein Gerät.</string>
+    <string name="report_category_offensive">Beleidigend oder verstörend</string>
+    <string name="report_category_harmful">Gefährlich oder schädlich</string>
+    <string name="report_category_wrong">Falsch oder irreführend</string>
+    <string name="report_category_other">Etwas anderes</string>
+    <string name="report_note_label">Noch etwas ergänzen? (optional)</string>
+    <string name="report_what_is_sent">Was gesendet wird</string>
+    <string name="report_include_prompt">Auch senden, was ich gesagt habe: %1$s</string>
+    <string name="report_send">Senden</string>
+    <string name="report_cancel">Abbrechen</string>
+    <string name="report_skill_title">Diesen Skill melden</string>
+    <string name="report_skill_what_is_sent">Welcher Skill gemeldet wird</string>
+    <string name="skills_report_action">Diesen Skill melden</string>
+
+    <!-- Bug reporter -->
+    <string name="bug_report_fab_description">Fehler melden</string>
+    <string name="bug_report_fab_hint">Zieh mich aus dem Weg</string>
+    <string name="bug_report_title">Fehler melden</string>
+    <string name="bug_report_review_title">Vor dem Senden</string>
+    <string name="bug_report_sent_title">Bericht gesendet</string>
+    <string name="bug_report_what_happened">Was ist passiert?</string>
+    <string name="bug_report_public_warning">Wird öffentlich auf GitHub gepostet und ist für jeden lesbar.</string>
+    <string name="bug_report_private_label">Möchtest du etwas lieber nicht öffentlich teilen?</string>
+    <string name="bug_report_optional">Optional</string>
+    <string name="bug_report_private_helper">Nur Aris Betreuer können das sehen. Wird nach 90 Tagen gelöscht.</string>
+    <string name="bug_report_always_title">Immer enthalten</string>
+    <string name="bug_report_always_blurb">Deine Ari- und Android-Version, dein Gerätemodell, welche Assistenten/Modelle du nutzt und welche Skills installiert sind. Nichts davon identifiziert dich.</string>
+    <string name="bug_report_files_title">Diagnosedateien</string>
+    <string name="bug_report_files_blurb">Optional und niemals öffentlich.</string>
+    <string name="bug_report_consent">Die unten ausgewählten Dateien senden</string>
+    <string name="bug_report_consent_blurb">Sie werden privat auf Aris Server gespeichert, verschlüsselt übertragen und gespeichert und sind nur für Aris Betreuer sichtbar. Automatische Löschung nach 90 Tagen. Vorher löschbar unter Einstellungen › Debug › Meine Berichte.</string>
+    <string name="bug_report_file_logcat">Bereinigtes Protokoll</string>
+    <string name="bug_report_file_logcat_note">Schlüssel und Adressen entfernt</string>
+    <string name="bug_report_file_screenshot">Screenshot</string>
+    <string name="bug_report_file_screenshot_note">Der Bildschirm, auf dem du warst</string>
+    <string name="bug_report_file_conversation">Unterhaltung dieser Sitzung</string>
+    <string name="bug_report_file_commands">Befehlsaufnahmen</string>
+    <string name="bug_report_file_wake_audio">Fehlaktivierungs-Audio</string>
+    <string name="bug_report_file_all_audio">Alle Aufnahmen</string>
+    <string name="bug_report_file_count_size">%1$s · %2$s</string>
+    <string name="bug_report_review_action">Prüfen und senden</string>
+    <string name="bug_report_send_action">Bericht senden</string>
+    <string name="bug_report_review_blurb">Genau das verlässt dein Handy. Sonst nichts.</string>
+    <string name="bug_report_public_section">Kommt auf GitHub</string>
+    <string name="bug_report_public_section_blurb">Dauerhaft öffentlich lesbar.</string>
+    <string name="bug_report_private_section">Privat gesendet</string>
+    <string name="bug_report_private_section_blurb">Nur für Betreuer, nach 90 Tagen gelöscht.</string>
+    <string name="bug_report_nothing_private">Es wird nichts Privates gesendet.</string>
+    <string name="bug_report_your_private_note">Deine private Notiz</string>
+    <string name="bug_report_error_rejected">Bericht wurde abgelehnt: %1$s. Ändere ihn und versuch es noch einmal.</string>
+    <string name="bug_report_error_offline">Aris Server nicht erreichbar. Prüf deine Verbindung und versuch es noch einmal.</string>
+    <string name="bug_report_thanks">Danke — das hilft sehr</string>
+    <string name="bug_report_thanks_blurb">Dein Bericht ist auf GitHub. Du kannst ihn dort auch ohne Konto verfolgen.</string>
+    <string name="bug_report_issue_number">Issue #%1$d</string>
+    <string name="bug_report_open_on_github">Auf GitHub öffnen</string>
+    <string name="bug_report_done">Fertig</string>
+    <string name="bug_report_retention_note">Deine Diagnosedateien werden privat gespeichert und nach 90 Tagen automatisch gelöscht. Du findest diesen Bericht unter Einstellungen › Debug › Meine Berichte.</string>
+
+    <plurals name="bug_report_recordings">
+        <item quantity="one">%1$d Aufnahme</item>
+        <item quantity="other">%1$d Aufnahmen</item>
+    </plurals>
+    <plurals name="bug_report_turns">
+        <item quantity="one">%1$d Nachricht</item>
+        <item quantity="other">%1$d Nachrichten</item>
+    </plurals>
+    <string name="onboarding_testing_build_warning">Du nutzt eine Testversion von Ari. Es kann zu Fehlern kommen — melde sie gerne, um die App zu verbessern.</string>
+    <string name="onboarding_testing_build_data">In dieser Testversion werden Debug-Daten auf deinem Gerät gespeichert (inkl. Gesprächsprotokollen und Audioaufnahmen). Sie werden NIEMALS automatisch gesendet, sondern nur mit deiner ausdrücklichen Zustimmung bei einem Fehlerbericht. Du kannst sie jederzeit unter Einstellungen › Debug löschen.</string>
+    <string name="my_reports_title">Meine Berichte</string>
+    <string name="my_reports_empty">Du hast von diesem Handy noch keine Fehlerberichte gesendet.</string>
+    <string name="my_reports_untitled">Fehlerbericht</string>
+    <string name="my_reports_meta">#%1$d · gesendet %2$s · Dateien gelöscht am %3$s</string>
+    <string name="my_reports_meta_expired">#%1$d · gesendet %2$s · Dateien bereits gelöscht</string>
+    <string name="my_reports_view">Auf GitHub ansehen</string>
+    <string name="my_reports_withdraw">Zurückziehen</string>
+    <string name="my_reports_confirm_title">Diesen Bericht zurückziehen?</string>
+    <string name="my_reports_confirm_body">Deine Dateien werden endgültig gelöscht. Deine Beschreibung wird im öffentlichen Issue geleert, GitHub speichert aber eine Änderungshistorie. Das Issue selbst bleibt bestehen.</string>
+    <string name="my_reports_confirm_withdraw">Zurückziehen</string>
+    <string name="my_reports_confirm_keep">Behalten</string>
+    <string name="my_reports_withdraw_failed">Aris Server nicht erreichbar, nichts wurde zurückgezogen. Prüf deine Verbindung und versuch es noch einmal.</string>
+    <string name="my_reports_footnote">Diese Liste existiert nur auf diesem Handy. Nach einer Deinstallation kannst du Berichte nicht mehr hierüber zurückziehen; gespeicherte Daten werden nach 90 Tagen automatisch gelöscht.</string>
+    <string name="settings_my_reports_title">Meine Berichte</string>
+    <string name="settings_my_reports_blurb">Von diesem Handy gesendete Fehlerberichte. Auf GitHub ansehen oder zurückziehen.</string>
+    <string name="settings_device_info_title">Dieses Gerät</string>
+    <string name="settings_device_info_copy">Kopieren</string>
+    <string name="settings_device_info_copied">Gerätedetails kopiert</string>
+    <string name="settings_device_info_loading">Lese Gerätedetails…</string>
+    <string name="settings_device_info_device">Gerät</string>
+    <string name="settings_device_info_chip">Chip</string>
+    <string name="settings_device_info_android">Android</string>
+    <string name="settings_device_info_memory">Arbeitsspeicher</string>
+    <string name="settings_device_info_cpu">Prozessor</string>
+    <string name="settings_device_info_cpu_value">%1$d Kerne, %2$s</string>
+    <string name="settings_device_info_cpu_features">CPU-Funktionen</string>
+    <string name="settings_device_info_none">Keine</string>
+    <string name="settings_device_info_ari">Ari</string>
+    <string name="settings_device_info_engine">Engine</string>
+    <string name="settings_device_info_assistant">Assistent</string>
+    <string name="settings_device_info_llm">Lokales Modell</string>
+    <string name="settings_device_info_speech">Spracherkennung</string>
+    <string name="crash_prompt_title">Ari ist beim letzten Mal abgestürzt</string>
+    <string name="crash_prompt_body">Ein Bericht ist der schnellste Weg, den Fehler zu beheben. Du siehst vor dem Senden genau, was enthalten ist.</string>
+    <string name="crash_prompt_report">Melden</string>
+    <string name="crash_prompt_dismiss">Jetzt nicht</string>
+    <string name="settings_crash_now_title">Ari jetzt abstürzen lassen</string>
+    <string name="settings_crash_now_blurb">Lässt die App absichtlich abstürzen, um die Absturzmeldung zu testen. Gespeicherte Daten gehen dabei nicht verloren.</string>
+    <string name="bug_report_upload_total">Upload</string>
+
+    <!-- Wake sample recorder -->
+    <string name="settings_wake_samples_title">Aktivierungswort-Beispiele aufnehmen</string>
+    <string name="settings_wake_samples_blurb">Nimm jemanden beim Sagen des Aktivierungsworts auf, damit Ari mit echten Stimmen getestet werden kann. Bleibt auf diesem Gerät, bis du es exportierst.</string>
+    <string name="wake_samples_title">Aktivierungswort-Beispiele</string>
+    <string name="wake_samples_blurb">Benenne das Set, wähle deinen Ort und nimm pro Position einen Abschnitt auf. Sag die Phrase mehrmals in normaler Lautstärke mit Pausen dazwischen.</string>
+    <string name="wake_samples_set_name_label">Wessen Stimme</string>
+    <string name="wake_samples_phrase_label">Aufgenommene Phrase</string>
+    <string name="wake_samples_start_set">Set starten</string>
+    <string name="wake_samples_end_set">Set beenden</string>
+    <string name="wake_samples_segments_recorded">Aufgenommene Abschnitte: %1$d</string>
+    <string name="wake_samples_room_label">Raum</string>
+    <string name="wake_samples_distance_label">Abstand zum Handy</string>
+    <string name="wake_samples_background_label">Hintergrundgeräusche</string>
+    <string name="wake_samples_distance_near">Direkt daneben</string>
+    <string name="wake_samples_distance_mid">Ein paar Schritte entfernt</string>
+    <string name="wake_samples_distance_across">Quer durch den Raum</string>
+    <string name="wake_samples_background_quiet">Ruhig</string>
+    <string name="wake_samples_background_tv">Fernseher</string>
+    <string name="wake_samples_background_kitchen">Küchengeräusche</string>
+    <string name="wake_samples_background_conversation">Gespräche</string>
+    <string name="wake_samples_background_music">Musik</string>
+    <string name="wake_samples_record">Abschnitt aufnehmen</string>
+    <string name="wake_samples_stop">Stoppen und speichern</string>
+    <string name="wake_samples_cancel">Abbrechen</string>
+    <string name="wake_samples_dismiss">OK</string>
+    <string name="wake_samples_countdown">In Position gehen… %1$d</string>
+    <string name="wake_samples_recording_hint">Sag die Phrase, Pause, nochmal. Der Balken bewegt sich, wenn Ari dich hört.</string>
+    <string name="wake_samples_takes">Erkannte Versuche: %1$d</string>
+    <string name="wake_samples_loudness">Sprachlautstärke: %1$d%%</string>
+    <string name="wake_samples_too_quiet">Zu leise. Geh näher ans Handy oder sprich lauter.</string>
+    <string name="wake_samples_countdown_option">Countdown vor der Aufnahme</string>
+    <string name="wake_samples_mark">Versuch markieren (%1$d)</string>
+    <string name="wake_samples_mark_hint">Optional. Tippe kurz nach jedem Versuch darauf, damit die exportierte Datei die genaue Anzahl kennt.</string>
+    <string name="wake_samples_marked">%1$d Versuche markiert</string>
+    <string name="wake_samples_needs_conditions">Füll zuerst Raum, Abstand und Hintergrundgeräusche aus.</string>
+    <string name="wake_samples_problem_mic">Ari hört nicht zu, deshalb gibt es kein Mikrofon zum Aufnehmen. Schalte das Aktivierungswort ein und versuch es noch einmal.</string>
+    <string name="wake_samples_problem_busy">Ari ist mitten in einer Sprachantwort. Warte kurz und versuch es noch einmal.</string>
+    <string name="wake_samples_stored">%1$d Aufnahmen</string>
+    <string name="wake_samples_export">Exportieren</string>
+    <string name="wake_samples_clear">Alle löschen</string>
+    <string name="wake_samples_clear_title">Alle Beispiele löschen?</string>
+    <string name="wake_samples_clear_body">Die auf diesem Handy aufgenommenen Aktivierungswort-Beispiele werden gelöscht.</string>
+    <string name="wake_samples_clear_confirm">Löschen</string>
+    <string name="wake_samples_export_chooser">Aktivierungswort-Beispiele exportieren</string>
+    <plurals name="notif_false_wake_burst_text">
+        <item quantity="one">Es ist heute einmal ohne Grund aufgewacht. Tippen zum Beheben.</item>
+        <item quantity="other">Es ist heute %1$d-mal ohne Grund aufgewacht. Tippen zum Beheben.</item>
+    </plurals>
+    <plurals name="false_wake_advice_burst_body">
+        <item quantity="one">Ari ist in den letzten 24 Stunden einmal grundlos aufgewacht.</item>
+        <item quantity="other">Ari ist in den letzten 24 Stunden %1$d-mal grundlos aufgewacht.</item>
+    </plurals>
+
+    <!-- What's new -->
+    <string name="whats_new_title">Was ist neu in Ari %1$s</string>
+    <string name="whats_new_dismiss">Verstanden</string>
+    <string name="whats_new_changelog">Vollständiges Changelog</string>
+    <string name="whats_new_skill_updates">Einiges davon kommt als Skill-Update. Installiere es über das Banner auf dem Startbildschirm.</string>
+    <string name="whats_new_1_0_0_released_title">Raus aus der Testphase</string>
+    <string name="whats_new_1_0_0_released_body">Das ist Aris erste öffentliche Version. Danke fürs Testen und für jeden gemeldeten Fehler!</string>
+    <string name="whats_new_1_0_0_bugs_title">Der Fehler-Button ist weg</string>
+    <string name="whats_new_1_0_0_bugs_body">Er war nur für die Testphase. Um jetzt ein Problem zu melden, geh auf „Über Ari“ → „Auf GitHub ansehen“. Alte Berichte findest du unter Einstellungen › Debug › Meine Berichte.</string>
+    <string name="whats_new_1_0_0_location_title">Dein Standort und Datenschutz</string>
+    <string name="whats_new_1_0_0_location_body">Orte erklärt jetzt vor Androids Abfrage, wie Ari deinen Standort nutzt. Aris Datenschutzerklärung findest du unter „Über Ari“.</string>
+    <string name="whats_new_1_0_0_more_title">Kleinere Änderungen</string>
+    <string name="whats_new_1_0_0_more_body">„Zuhören fertig einrichten“ verschwindet, sobald es wieder auf „Immer“ oder „Nie“ steht. Das Zurückziehen eines Berichts ohne Verbindung schließt Ari nicht mehr.</string>
+
+    <!-- Paired devices -->
+    <string name="devices_this_phone_name">Name dieses Handys</string>
+    <string name="devices_name_save">Speichern</string>
+    <string name="devices_paired_heading">Gekoppelte Geräte</string>
+    <string name="devices_paired_blurb">Deine Geräte, die mit Ari auf diesem Handy zusammenarbeiten. Sie finden sich im lokalen Netzwerk oder über Bluetooth in der Nähe.</string>
+    <string name="devices_none">Noch keine gekoppelten Geräte.</string>
+    <string name="devices_not_default_assistant">Ari ist nicht dein Standard-Assistent — bei ausgeschaltetem Aktivierungswort kann Android die App schließen, sodass die Verbindung abreißt.</string>
+    <string name="devices_kind_phone">Handy</string>
+    <string name="devices_kind_computer">Computer</string>
+    <string name="devices_remove">Entfernen</string>
+    <string name="devices_remove_title">%1$s entfernen?</string>
+    <string name="devices_remove_body">Es arbeitet dann nicht mehr mit deinen anderen Geräten zusammen, bis es erneut gekoppelt wird.</string>
+    <string name="devices_remove_cancel">Abbrechen</string>
+    <string name="devices_remove_failed">%1$s konnte nicht entfernt werden.</string>
+    <string name="devices_bluetooth_blurb">Erlaube „Geräte in der Nähe“, damit sich deine Geräte auch über Bluetooth erreichen, wenn sie nicht im selben WLAN sind.</string>
+    <string name="devices_bluetooth_allow">Geräte in der Nähe erlauben</string>
+    <string name="devices_bluetooth_refused">Android fragt nicht noch einmal. Aktiviere „Geräte in der Nähe“ für Ari in den Einstellungen.</string>
+    <string name="devices_bluetooth_settings">Aris Einstellungen öffnen</string>
+    <string name="devices_pair_computer">Mit Computer koppeln</string>
+    <string name="devices_scan_instructions">Öffne auf dem Computer in Ari Einstellungen → Geräte → Handy koppeln und richte die Kamera auf den Code.</string>
+    <string name="devices_scan_camera_denied">Ari braucht die Kamera für den Code. Du kannst stattdessen den kurzen Code eintippen.</string>
+    <string name="devices_type_code_label">Oder 8-stelligen Computer-Code eingeben</string>
+    <string name="devices_type_code_hint">Auf dem Computer unter Geräte → Weiteren Computer koppeln angezeigt.</string>
+    <string name="devices_pair_button">Koppeln</string>
+    <string name="devices_pairing">Kopple…</string>
+    <string name="devices_paired">Mit %1$s gekoppelt.</string>
+    <string name="devices_done">Fertig</string>
+    <string name="devices_try_again">Nochmal versuchen</string>
+    <string name="devices_error_not_ari">Das ist kein Ari-Kopplungscode.</string>
+    <string name="devices_error_gone">Dieser Code ist abgelaufen oder wurde schon benutzt. Lass dir auf dem Computer einen neuen anzeigen.</string>
+    <string name="devices_error_digits">Codes haben acht Ziffern.</string>
+    <string name="devices_error_other_paired">Dieses Gerät ist bereits mit anderen Geräten gekoppelt. Entferne es dort zuerst.</string>
+    <string name="devices_error_failed">Koppeln fehlgeschlagen. Prüf, ob beide Geräte im selben Netzwerk sind oder nah beieinander mit aktiviertem Bluetooth.</string>
+    <string name="devices_handed_note">Von %1$s</string>
+    <string name="devices_handed_title">Unterhaltung von %1$s</string>
+    <string name="devices_moved_note">Verschoben von %1$s</string>
+    <string name="devices_moved_timer">%1$s, endet um %2$s</string>
+    <string name="devices_moved_alarm">%1$s, %2$s</string>
+</resources>

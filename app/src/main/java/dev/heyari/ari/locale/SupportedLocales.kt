@@ -38,6 +38,7 @@ object SupportedLocales {
     val entries: List<LocaleInfo> = listOf(
         LocaleInfo(code = "en", nativeName = "English", englishName = "English"),
         LocaleInfo(code = "it", nativeName = "Italiano", englishName = "Italian"),
+        LocaleInfo(code = "de", nativeName = "Deutsch", englishName = "German"),
     )
 
     /** Currently supported language codes, derived from [entries]. */
